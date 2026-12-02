@@ -1,3 +1,5 @@
+//! Keeps the text before the first `/` of a browser token; the literal `Other` passes through.
+//! Input: `&str`; output: `String`. Pure string helper.
 pub fn trim_browser_name(browser_string: &str) -> String {
     if browser_string == "Other" {
         return browser_string.to_string();

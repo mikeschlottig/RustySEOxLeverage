@@ -1,3 +1,9 @@
+/**
+ * Collapsible Images section of the General sidebar: total images and those with and without alt text.
+ * Reads crawlData from `@/store/GlobalCrawlDataStore`; each entry of `images.Ok` is read as a tuple whose index 1 is the alt text.
+ * Writes nothing to the store. Exports default memoized `Images` component. `@ts-nocheck` disables type checking.
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import React, { useMemo, useState, useCallback, memo } from "react";

@@ -1,3 +1,9 @@
+/**
+ * AI chat panel: sends each prompt, with a page SEO and performance report, to ask_rusty_command.
+ * Default export AIcontainer(). Reads the zustand stores for page speed, on-page SEO and content; missing values show "No page crawled yet".
+ * Message history is kept in sessionStorage under "chat_messages". The report is attached only when pathname is "/".
+ */
+
 // @ts-nocheck
 "use client";
 import React, { useRef, useEffect, useState } from "react";

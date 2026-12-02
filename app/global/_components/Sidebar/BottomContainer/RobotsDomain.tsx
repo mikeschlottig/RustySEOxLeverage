@@ -1,3 +1,9 @@
+/**
+ * Robots.txt viewer: listens for `robots_txt` events and shows the payload as syntax-highlighted text.
+ * Reads `crawlData`, `robots` and `setRobots` from `@/store/GlobalCrawlDataStore`; the listener re-registers on each crawlData change.
+ * Exports default `RobotsDomain`. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import { listen } from "@tauri-apps/api/event";

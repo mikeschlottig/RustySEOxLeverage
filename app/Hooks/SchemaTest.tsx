@@ -1,3 +1,9 @@
+/**
+ * Builds a Google Rich Results Test URL for a page URL; the default export returns null on error.
+ * Input is percent-encoded with encodeURIComponent and sent as the url query parameter.
+ * Pure string construction; the only side effect is console.error on failure.
+ */
+
 "use client";
 function SchemaTextEncoder(originalURL: any) {
   try {

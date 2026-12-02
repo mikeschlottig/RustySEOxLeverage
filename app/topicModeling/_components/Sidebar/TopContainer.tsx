@@ -1,3 +1,8 @@
+/**
+ * Top half of the topic-modeling sidebar: a Mantine tab strip (Domain, Improvements, Task, boo) with no panels.
+ * Duplicates the tab list in BottomContainer.tsx; no state or side effects.
+ */
+
 import { Tabs } from "@mantine/core";
 
 const TopContainer = () => {

@@ -1,3 +1,5 @@
+//! Tauri command `check_logs_command`: optionally stores logs in `serverlog.db`, then analyses them.
+//! Input: `LogInput`, a `storing_logs` flag and a project name; output: `Result<(), String>`. Storage errors are printed, not returned.
 use super::{
     analyser::LogResult,
     database::{add_data_to_serverlog_db, create_serverlog_db},

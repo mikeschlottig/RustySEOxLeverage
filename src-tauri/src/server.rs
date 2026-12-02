@@ -1,3 +1,6 @@
+//! Rusty Chat router: `ask_rusty_command` sends a prompt to Ollama or Gemini per the saved AI model.
+//! Ollama: POST localhost:11434/api/generate with model `llama3.1`. Gemini: POST to generativelanguage with `gemini-2.0-flash-001` and the saved key. Other values fall back to Ollama.
+//! `rusty_server` (Actix on 127.0.0.1:8080) is defined here but its call in `main.rs` is commented out, so it does not start.
 use crate::gemini;
 use crate::globals;
 use actix_web::{web, App, HttpServer, Responder};

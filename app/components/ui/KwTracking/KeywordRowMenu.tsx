@@ -1,3 +1,9 @@
+/**
+ * Delete action for a tracked keyword, shown only on the root route after mount.
+ * Renders an empty placeholder unless the pathname is / and the component has mounted.
+ * Delete calls removeKeyword with keywordId.
+ */
+
 import React from "react";
 import { MoreHorizontal, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";

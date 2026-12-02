@@ -1,3 +1,9 @@
+/**
+ * Collapsible card for one checklist section: tasks with completion checkboxes and a progress bar.
+ * Exports TaskSection({ section }); copies section.tasks into local state, so toggles never reach the Sections data.
+ * Completion state is in-memory only; nothing is persisted.
+ */
+
 import { useState } from "react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";

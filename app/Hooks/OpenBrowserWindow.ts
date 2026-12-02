@@ -1,3 +1,8 @@
+/**
+ * Opens a URL in the system browser through Tauri's shell plugin (`open` from @tauri-apps/plugin-shell).
+ * Default export openBrowserWindow(url) resolves to void; failures are logged with console.error, not rethrown.
+ */
+
 "use client";
 import { open } from "@tauri-apps/plugin-shell";
 

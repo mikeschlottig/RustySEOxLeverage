@@ -1,3 +1,9 @@
+/**
+ * Collapsible Schema section of the General sidebar: counts pages and schema entries found in crawlData.
+ * Reads the whole `@/store/GlobalCrawlDataStore` state (crawlData is derived from it); writes nothing to the store.
+ * Exports default memoized `Schema` component. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import React, { useMemo, useState, useCallback, memo } from "react";

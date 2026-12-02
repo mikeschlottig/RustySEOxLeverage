@@ -1,3 +1,6 @@
+//! Tauri command handlers: SEO DB reads, link checks, Google and Clarity data, Ollama, keyword tracking.
+//! Each command wraps a function from `crawler::db`, `crawler::libs` or `settings`, converting errors to `String`.
+//! Side effects: `write_model_to_disk` writes `models/ai.toml` under the app data dir; the settings file is opened with the OS opener.
 use crate::crawler::db;
 use crate::crawler::db::GscMatched;
 use crate::crawler::db::KeywordsSummary;

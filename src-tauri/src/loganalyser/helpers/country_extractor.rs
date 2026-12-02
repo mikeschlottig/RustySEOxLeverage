@@ -1,3 +1,5 @@
+//! Maps an IP to a coarse country label from its first octet, via a fixed table, not GeoIP.
+//! Input: `&str` IP; output: `Option<String>` that is always Some (`Unknown (IPv6)` for IPv6, `Unknown` for unlisted prefixes). Pure.
 pub fn extract_country(ip: &str) -> Option<String> {
     if ip.contains(':') {
         Some("Unknown (IPv6)".to_string())

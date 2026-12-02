@@ -1,3 +1,9 @@
+/**
+ * Technical SEO checklist built from a PageSpeed (Lighthouse) result, with pass or fail per audit.
+ * Prop pageSpeed; renders nothing without it and stores the result in usePageSpeedStore.
+ * Fix text is static copy: the AI feedback flag is hard-wired to false, so no live suggestions appear.
+ */
+
 // @ts-nocheck
 import React, { useEffect } from "react";
 import usePageSpeedStore from "@/store/StorePerformance";

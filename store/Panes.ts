@@ -1,3 +1,8 @@
+/**
+ * Persisted zustand store of 14 panel-visibility flags, saved under `visibility-store`.
+ * Exports default `useStore` with showComponent, hideComponent and toggleComponent. Every flag starts as true.
+ */
+
 import create from "zustand";
 import { persist } from "zustand/middleware";
 

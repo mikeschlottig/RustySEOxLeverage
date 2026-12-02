@@ -1,3 +1,6 @@
+//! Serde types for the PageSpeed Insights (Lighthouse) v5 response, plus the `Crawler` config holder.
+//! Fields carry camelCase `serde(rename)` attributes that mirror the PSI JSON; this file performs no I/O.
+//! `Crawler` bundles a `reqwest::Client` with a `Settings` value.
 use reqwest::Client;
 use serde::{Deserialize, Serialize};
 use serde_json::Value;

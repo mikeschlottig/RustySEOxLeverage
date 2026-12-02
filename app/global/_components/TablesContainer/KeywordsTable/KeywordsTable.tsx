@@ -1,3 +1,10 @@
+/**
+ * Keywords table: one row per page with its top keyword counts as dynamic "Top N" columns and an Excel export.
+ * Props: rows (url plus keywords as [keyword, count] pairs), tabName, rowHeight (default 25), overscan (default 5).
+ * Column count follows the longest keywords array among the rows; widths and alignments are rebuilt when it changes.
+ * Export: invoke("create_keywords_excel_command"), then Tauri save and writeFile. isGeneratingExcel is set in useGlobalCrawlStore.
+ */
+
 // @ts-nocheck
 "use client";
 

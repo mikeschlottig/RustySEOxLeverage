@@ -1,3 +1,9 @@
+/**
+ * Rusty Feedback sidebar tab: a weighted performance score plus SEO and content ratings with summaries.
+ * Reads the page-SEO and page-speed stores and sessionStorage key score; no Tauri or network calls.
+ * Default export AIFeedbackTab; props pageSpeed, loading and seo.
+ */
+
 // @ts-nocheck
 import React, { useState, useEffect, useMemo } from "react";
 import { Bot } from "lucide-react";

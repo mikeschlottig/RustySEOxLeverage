@@ -1,3 +1,9 @@
+/**
+ * Area chart of server-log hits per hour or per day, split into human and crawler series, with a range selector.
+ * Reads `entries` from `useLogAnalysis` and `currentLogs` from `useCurrentLogs`; buckets by `timestamp` and `is_crawler`.
+ * Range options (all time, 7, 30, 90 days) are counted back from the newest entry. Exports `TimelineChart`.
+ */
+
 // @ts-nocheck
 "use client";
 

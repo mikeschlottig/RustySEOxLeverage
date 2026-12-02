@@ -1,3 +1,6 @@
+//! Routes AI prompts (summary, topics, headings, JSON-LD) to Gemini or a `genai` chat model.
+//! The model name is read via `actions::ai_model_read()`; "gemini" calls `crate::gemini`, anything else calls `genai::Client::exec_chat`.
+//! The `genai` function also runs `gemini::greet` on the non-Gemini branch and discards its output; the model name comes from `models/ai.toml` in the data dir.
 use directories::ProjectDirs;
 use genai::chat::{ChatMessage, ChatRequest, ChatResponse};
 use genai::client::Client;

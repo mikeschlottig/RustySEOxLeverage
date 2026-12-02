@@ -1,3 +1,9 @@
+/**
+ * Metric card for FCP: Lighthouse first-contentful-paint score as a percent, with a Poor/Average/Good label.
+ * Default export FcpEl({ stat, loading, url }); stat is the PageSpeed response read at lighthouseResult.audits.
+ * Clicking the "Paint Timing" label opens the pagespeed.web.dev report for url via openBrowserWindow.
+ */
+
 "use client";
 import React from "react";
 

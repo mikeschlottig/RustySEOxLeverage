@@ -1,3 +1,6 @@
+//! Builds in-memory XLSX workbooks from crawl JSON rows for the Excel export commands.
+//! Each `generate_*` returns the file as `Vec<u8>` via `save_to_buffer`; nothing is written to disk.
+//! Rows are read by key (e.g. `url`, `headings.h1`, `flesch.Ok`); missing keys become blank cells or Err, per function.
 use rust_xlsxwriter::{workbook, worksheet, Format, FormatAlign, FormatBorder, Workbook};
 use serde_json::Value;
 

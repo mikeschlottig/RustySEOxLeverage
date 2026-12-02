@@ -1,3 +1,8 @@
+/**
+ * Read-only panel showing the saved Google Analytics GA4 ID, masked until Show is clicked.
+ * Loads it through the Tauri command get_google_analytics_id. Default export GoogleAnalyticsConf.
+ */
+
 "use client";
 
 import { useEffect, useState } from "react";

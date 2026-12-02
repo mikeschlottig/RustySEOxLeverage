@@ -1,3 +1,8 @@
+/**
+ * Connector settings panel showing the active AI model, read through get_ai_model and check_ai_model.
+ * Shows a read-only llama3.1 field when the model is Ollama. Default export AIConfigurations; no props.
+ */
+
 "use client";
 import useGlobalConsoleStore from "@/store/GlobalConsoleLog";
 import { invoke } from "@tauri-apps/api/core";

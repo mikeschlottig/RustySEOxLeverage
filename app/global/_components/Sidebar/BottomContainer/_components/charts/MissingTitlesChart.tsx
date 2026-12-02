@@ -1,3 +1,10 @@
+/**
+ * Pie chart of missing page titles, from the `missingTitles` field of issuesData, against all crawled pages.
+ * Reads crawlData, javascript, css, issuesData and issuesView from `@/store/GlobalCrawlDataStore`; no Tauri calls.
+ * Unlike the other issue charts, this one reads an object field rather than issuesData.length.
+ * Exports default `MissingTitlesChart`. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 "use client";
 import * as React from "react";

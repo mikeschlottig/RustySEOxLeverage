@@ -1,3 +1,5 @@
+//! Tauri command `reverse_lookup`: reverse-DNS (PTR) lookup of an IP, returning one hostname or None.
+//! Network: DNS queries through `trust_dns_resolver::TokioAsyncResolver`. The `ptr_name` string built in the body is computed but never used.
 use std::net::IpAddr;
 use trust_dns_resolver::TokioAsyncResolver;
 

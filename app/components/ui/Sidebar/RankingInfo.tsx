@@ -1,3 +1,9 @@
+/**
+ * Queries sidebar tab: Search Console rows for the session URL, merged per query and shown in a table.
+ * Tauri invoke: call_gsc_match_url (URL from sessionStorage) and get_search_console_credentials.
+ * Sums clicks and impressions per query and impression-weights position; default export RankingInfo.
+ */
+
 import { invoke } from "@tauri-apps/api/core";
 import React, { useState, useEffect } from "react";
 import RankingMenus from "./RankingInfo/RankingMenus";

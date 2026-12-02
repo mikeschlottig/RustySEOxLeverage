@@ -1,3 +1,10 @@
+/**
+ * Collapsible Iframes section of the General sidebar: total iframe count across crawlData.
+ * Reads crawlData through a selector on `@/store/GlobalCrawlDataStore`; writes nothing to the store.
+ * Logs an error to the console if crawlData is not an array. Exports default memoized `Iframes` component.
+ * `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import React, { useMemo } from "react";
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";

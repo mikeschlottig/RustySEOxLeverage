@@ -1,3 +1,11 @@
+/**
+ * Bottom status bar: current URL and crawl state, task count, log tools and toggles for panels.
+ * Reads sessionStorage url and loading, localStorage tasks and logsStorage, and listens for
+ * sessionStorageUpdated, tasksUpdated, storage and localStorageChange events.
+ * Ctrl+L toggles the task drawer, Ctrl+Enter the Rusty AI drawer, Ctrl+H the sidebar.
+ * CrawlerType and FooterLoader show on /global, log tools on /serverlogs, the URL link on /.
+ */
+
 "use client";
 import React, { useEffect, useState, useCallback } from "react";
 import { LiaTasksSolid } from "react-icons/lia";

@@ -1,3 +1,9 @@
+/**
+ * shadcn-style Accordion wrappers around Radix (Accordion, AccordionItem, AccordionTrigger, AccordionContent).
+ * Client component; the trigger chevron rotates when open and content uses accordion animation classes.
+ * Styling only: no state, storage or network access beyond the Radix primitives.
+ */
+
 "use client";
 
 import * as React from "react";

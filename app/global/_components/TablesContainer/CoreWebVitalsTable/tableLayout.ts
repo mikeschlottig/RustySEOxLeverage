@@ -1,3 +1,9 @@
+/**
+ * Column widths, alignments and header labels for the Core Web Vitals table.
+ * Exports initialColumnWidths (18 entries), initialColumnAlignments (20 entries) and headerTitles (18 entries).
+ * The three arrays are not length-matched; no code checks them against each other.
+ */
+
 // Column configurations
 export const initialColumnWidths = [
   "40px", // ID

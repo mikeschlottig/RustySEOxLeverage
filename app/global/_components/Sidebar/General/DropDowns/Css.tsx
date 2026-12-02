@@ -1,3 +1,9 @@
+/**
+ * Collapsible CSS section of the General sidebar: counts external and inline stylesheets across crawlData.
+ * Reads crawlData and setCss from `@/store/GlobalCrawlDataStore`; writes { inline, external, total } via setCss.
+ * Exports default memoized `Css` component. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import React, { useMemo, useState, useCallback, useEffect, memo } from "react";

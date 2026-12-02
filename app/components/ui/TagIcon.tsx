@@ -1,3 +1,8 @@
+/**
+ * Inline SVG tag icon; all SVG props are spread onto the root svg element.
+ * Default export TagIcon.
+ */
+
 const TagIcon = (props: React.SVGProps<SVGSVGElement>) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"

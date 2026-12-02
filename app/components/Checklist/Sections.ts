@@ -1,3 +1,9 @@
+/**
+ * Static seed data for the checklist: three sections (Technical, On-Page, Off-Page) of tasks with assignees.
+ * Default export sections: Section[]. No storage, network or invoke calls.
+ * Avatars point to /placeholder.svg and the assignee names are sample values.
+ */
+
 interface Section {
   title: string;
   tasks: Task[];

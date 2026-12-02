@@ -1,3 +1,9 @@
+/**
+ * Table and totals of Lighthouse render-blocking-resources items: URL, bytes and wasted milliseconds.
+ * Total bytes are shown in MB; visibility comes from the Panes store renderBlocking flag.
+ * Default export RenderBlockingResources; prop pageSpeed (any).
+ */
+
 import useStore from "@/store/Panes";
 import useOnPageSeo from "@/store/storeOnPageSeo";
 import { useEffect } from "react";

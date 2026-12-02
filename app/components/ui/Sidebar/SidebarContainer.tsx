@@ -1,3 +1,9 @@
+/**
+ * Right-hand sidebar: two resizable panels of tabs for overview, content, suggestions, queries and checks.
+ * On mount invokes check_ollama and writes the result to the useOllamaStore global state.
+ * Default export SidebarContainer; panel width follows the VisibilityStore sidebar flag.
+ */
+
 import { Tabs } from "@mantine/core";
 import React, { useEffect } from "react";
 import {

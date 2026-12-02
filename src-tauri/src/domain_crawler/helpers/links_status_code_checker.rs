@@ -1,3 +1,7 @@
+//! Checks the HTTP status of a page's internal and external links with per-domain throttling and retries.
+//! Network: per link, a HEAD request with GET fallback via reqwest; concurrency capped at 8 by a Semaphore.
+//! Exports `get_links_status_code`, `LinkStatus` and `LinkCheckResults`; up to 3 attempts with jittered backoff.
+//! Caps each domain at 50 requests per call and skips duplicate URLs; 429 responses double that domain's delay.
 use std::collections::{HashMap, HashSet};
 use std::sync::Arc;
 use std::time::{Duration, Instant};

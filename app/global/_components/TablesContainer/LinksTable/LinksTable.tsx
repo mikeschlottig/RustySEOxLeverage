@@ -1,3 +1,11 @@
+/**
+ * Links table: virtualized link rows (anchor, rel, link, title, target, status, page) with a status filter.
+ * Props: rows, rowHeight (default 25), overscan (default 5), tabName.
+ * Export: more than 1000 rows -> exportLinksCSV (CSV file); otherwise invoke("generate_links_table_xlsx_command") then Tauri save and writeFile.
+ * Status filter (200, 201, 204, 400, 401, 403, 404, 500) is applied client-side. Column and row resize handles are local state.
+ * Reads and writes isGeneratingExcel in useGlobalCrawlStore.
+ */
+
 // @ts-nocheck
 "use client";
 

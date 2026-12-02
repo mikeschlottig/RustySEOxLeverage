@@ -1,3 +1,6 @@
+//! Splits `<script>` tags into external source URLs and non-empty inline script text.
+//! `extract_javascript` joins relative src values to a base `Url` with unwrap() and returns
+//! `JavaScript`. Pure, no I/O.
 use scraper::{Html, Selector};
 use serde::{Deserialize, Serialize};
 use url::Url;

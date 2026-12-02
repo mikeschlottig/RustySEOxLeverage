@@ -1,3 +1,9 @@
+/**
+ * General-sidebar H2 section: counts H2 headings in crawlData, including duplicates and length.
+ * Reads crawlData from `@/store/GlobalCrawlDataStore`; computes its sections locally and does not write them to the store.
+ * Exports default memoized `H2` component. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import React, { useMemo, memo, useState } from "react";

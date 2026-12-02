@@ -1,3 +1,9 @@
+/**
+ * Theme dropdown (Light, Dark, System) with a "Theme" placeholder.
+ * Accepts options, value and onChange props but ignores them: the items are hard-coded and unbound.
+ * Imports the shadcn select primitives from components/ui/select.
+ */
+
 import {
   Select,
   SelectContent,

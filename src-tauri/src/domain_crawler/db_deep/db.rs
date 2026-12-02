@@ -1,3 +1,6 @@
+//! SQLite store for custom-search extractor configs and deep-crawl history in `deep_crawl.db`.
+//! Tauri commands: create/read the history table, write history rows, store and clear custom search.
+//! `fetch_custom_search` opens a new r2d2 pool on every call.
 use directories::ProjectDirs;
 use r2d2::Pool;
 use r2d2_sqlite::SqliteConnectionManager;

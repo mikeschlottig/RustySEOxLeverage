@@ -1,3 +1,9 @@
+/**
+ * Heading bar for the PPC dashboard: title, description, optional back button and Add New Ad.
+ * Props: heading, description, onAddNew, showBackButton, onBack, ads, onImport and showImportExport.
+ * The Import/Export control renders only when showImportExport, ads and onImport are all set.
+ */
+
 // @ts-nocheck
 "use client";
 

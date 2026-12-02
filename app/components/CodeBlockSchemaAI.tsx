@@ -1,3 +1,8 @@
+/**
+ * Renders a schema code string as highlighted JavaScript (react-syntax-highlighter, Prism, solarizedlight).
+ * Default export CodeBlockSchemaAI({ code }); imports CodeBlock but does not use it.
+ */
+
 // @ts-nocheck
 import React from "react";
 import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";

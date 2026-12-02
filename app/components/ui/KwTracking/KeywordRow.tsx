@@ -1,3 +1,8 @@
+/**
+ * Table row for the tracking dashboard: renders visible cells plus a KeywordRowMenu actions cell.
+ * Logs and returns null for a row with no original id; forwards removeKeyword and keywordIds to the menu.
+ */
+
 import React from "react";
 import { Row } from "@tanstack/react-table";
 import { flexRender } from "@tanstack/react-table";

@@ -1,3 +1,10 @@
+/**
+ * Multi-file uploader for server log files: reads each file in 5 MB chunks and sends them to Tauri.
+ * Accepts text/plain, .log and .txt by default; the size limit comes from get_log_file_upload_size_command.
+ * Upload invokes check_logs_command with the selected project and a storingLogs flag from localStorage.
+ * Listens for progress-update events; on success stores the batch summary and calls closeDialog.
+ */
+
 // @ts-nocheck
 "use client";
 

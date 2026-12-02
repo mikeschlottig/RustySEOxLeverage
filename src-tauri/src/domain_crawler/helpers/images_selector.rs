@@ -1,3 +1,6 @@
+//! Lists `<img>` URLs with alt text and size-missing flags, then fetches each image's size, type and status.
+//! `extract_images_with_sizes_and_alts` sends concurrent HEAD requests (5 s timeout each) via reqwest: network I/O.
+//! A failed fetch still yields its row with size 0, empty type and status 0; errors go to stderr.
 use futures::future::join_all;
 use reqwest::StatusCode;
 use scraper::{Html, Selector};

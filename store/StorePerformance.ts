@@ -1,3 +1,9 @@
+/**
+ * Zustand store for PageSpeed Insights metrics (performance, FCP, LCP, CLS and others).
+ * Exports default `usePageSpeedStore` with setPageSpeedData, setChecksData and setGlobalPerformanceScore. In memory only; the store is untyped.
+ * `tbt` is set by setPageSpeedData but absent from the initial state, and the initial key `netowrkRequests` is misspelled.
+ */
+
 import create from "zustand";
 
 // Define the Zustand store

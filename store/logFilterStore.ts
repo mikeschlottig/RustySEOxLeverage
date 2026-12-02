@@ -1,3 +1,9 @@
+/**
+ * Zustand stores for server-log project data: current logs, project list, selected and all projects.
+ * Exports `useCurrentLogs`, `useProjectsLogs`, `useSelectedProject` and `useAllProjects`; in memory only.
+ * The state types (CurrentLogsState, ProjectsState, SelectedProject) are referenced but not declared in this file.
+ */
+
 // @ts-nocheck
 import { create } from "zustand";
 

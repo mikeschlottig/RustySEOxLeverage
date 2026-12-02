@@ -1,3 +1,9 @@
+/**
+ * Static data: 32 external SEO resource links (title, description, url, tags) for the SEO toolkit.
+ * Default export seoResources, consumed by app/components/ui/Footer/SeoToolkit/SeoToolkit.tsx.
+ * Entries are literal data with no logic.
+ */
+
 // @ts-nocheck
 const seoResources: Resource[] = [
   {

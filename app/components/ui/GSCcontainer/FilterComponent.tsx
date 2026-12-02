@@ -1,3 +1,8 @@
+/**
+ * Position filter dropdown (All, Top 1, Top 3, Top 5, Top 10) for keyword tables.
+ * Props: filter (number or null) and setFilter; choosing All passes null.
+ */
+
 import React from "react";
 
 interface FilterComponentProps {

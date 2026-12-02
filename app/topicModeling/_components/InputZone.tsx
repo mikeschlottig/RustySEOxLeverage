@@ -1,3 +1,9 @@
+/**
+ * Topic-modeling top bar: URL input that runs Tauri `crawl_domain` and caches the result.
+ * On success writes the result to the global crawl data store and sessionStorage key `GlobalCrawldata`; shows loader key `globalCrawler`.
+ * The second input (placeholder page_name) writes into the same `url` state, and its `page` state is never used.
+ */
+
 // @ts-nocheck
 "use client";
 import MenuDrawer from "@/app/components/ui/MenuDrawer";

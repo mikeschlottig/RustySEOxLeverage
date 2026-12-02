@@ -1,3 +1,8 @@
+/**
+ * Zustand store for six panel flags: sidebar, SERP keywords, SEO toolkit, custom search, chat, changelog.
+ * Exports `useVisibilityStore` with show and hide actions per panel. Initial state: sidebar true, the rest false. In memory only.
+ */
+
 import create from "zustand";
 
 // Define the types for the state

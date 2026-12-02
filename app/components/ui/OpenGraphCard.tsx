@@ -1,3 +1,9 @@
+/**
+ * Social Media Preview card: OpenGraph title, description, URL, image, type and site name.
+ * Opens LinkedIn and Facebook debuggers via openBrowserWindow; writes details to the useOnPageSeo store.
+ * Named export OpenGraphCard and default export; reads the Panes store opengraph flag.
+ */
+
 import openBrowserWindow from "@/app/Hooks/OpenBrowserWindow";
 import { FaLinkedin, FaFacebook } from "react-icons/fa";
 import { BsThreeDotsVertical } from "react-icons/bs";

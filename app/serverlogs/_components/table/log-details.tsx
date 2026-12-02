@@ -1,3 +1,9 @@
+/**
+ * Dialog showing one server-log entry: IP, timestamp, method, status, path, sizes, referer and bot/human badge.
+ * Named export `LogDetails({ log, isOpen, onClose })`; bot detection is a substring match on the user agent.
+ * Byte-identical to app/serverlogs/_components/WidgetTables/log-details.tsx.
+ */
+
 import {
   Dialog,
   DialogContent,

@@ -1,3 +1,9 @@
+/**
+ * Export button for the table toolbar; its label reads "Loading..." while an Excel export runs.
+ * Reads isGeneratingExcel from the global crawl store and calls the download prop on click.
+ * Props are typed any; loading and setLoading are accepted but not used.
+ */
+
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 
 const DownloadButton = ({ download, loading, setLoading }: any) => {

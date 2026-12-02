@@ -1,3 +1,5 @@
+//! Decides whether a fetched response is an HTML page: `is_html_page` (async, no I/O).
+//! True only when Content-Type contains `text/html` and the body matches html/head/body selectors.
 use scraper::{Html, Selector};
 
 pub async fn is_html_page(body: &str, content_type: Option<&str>) -> bool {

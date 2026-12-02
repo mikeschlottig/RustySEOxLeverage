@@ -1,3 +1,10 @@
+/**
+ * Row action menu for crawl-history tables: copy, open, re-crawl, to-do, search engines and validators.
+ * Props: data (row with url and strategy), crawl (callback taking a url and optional mode), url fallback.
+ * Side effects: clipboard writes, sessionStorage key reCrawlUrl, external pages via openBrowserWindow.
+ * The to-do entry opens a Mantine Modal that renders the Todo component.
+ */
+
 import openBrowserWindow from "@/app/Hooks/OpenBrowserWindow";
 import {
   DropdownMenu,

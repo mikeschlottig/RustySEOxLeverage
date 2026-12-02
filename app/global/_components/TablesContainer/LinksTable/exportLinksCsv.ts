@@ -1,3 +1,9 @@
+/**
+ * Exports the Links table rows to a CSV file through a native save dialog (Tauri dialog and fs plugins).
+ * exportLinksCSV(data): 8 columns (index, anchor, rel, link, title, target, status, page); every value except the index is quoted.
+ * Side effects: message dialogs, save() for the path, writeTextFile for the file. Empty data shows an error and writes nothing.
+ */
+
 // @ts-nocheck
 import { message, save } from "@tauri-apps/plugin-dialog";
 import { writeTextFile } from "@tauri-apps/plugin-fs";

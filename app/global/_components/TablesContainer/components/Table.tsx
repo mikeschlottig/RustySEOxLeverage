@@ -1,3 +1,9 @@
+/**
+ * Generic react-table grid with global search, sorting, resizable columns and a column picker.
+ * Props: columns (Column[]), data (any[]) and optional onCellClick and onCellRightClick callbacks.
+ * Boolean columns mobileFriendly and indexable render Yes/No; right-click offers View Details.
+ */
+
 // @ts-nocheck
 import React, { useState, useMemo, useCallback, useEffect } from "react";
 import {

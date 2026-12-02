@@ -1,3 +1,9 @@
+/**
+ * Google SERP preview card showing page title, description, domain and favicon.
+ * Default export GooglePreview({ pageTitle, pageDescription, favicon_url }); the url prop is declared but not destructured.
+ * Reads the "url" key from sessionStorage on title change, reads Visible.serp from the store "@/store/Panes" to show or hide, and truncates title and description past 60 characters.
+ */
+
 "use client";
 import useStore from "@/store/Panes";
 import { useEffect, useState } from "react";

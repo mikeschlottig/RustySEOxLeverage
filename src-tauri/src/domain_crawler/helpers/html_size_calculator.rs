@@ -1,3 +1,5 @@
+//! Builds a one-item `Vec<Sizes>` (bytes and whole kilobytes) from an optional byte count.
+//! `calculate_html_size` returns an empty vec for None; KB is integer division by 1024. Pure.
 use serde::{Deserialize, Serialize};
 
 #[derive(Clone, Serialize, Deserialize, Debug)]

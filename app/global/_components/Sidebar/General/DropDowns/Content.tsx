@@ -1,3 +1,10 @@
+/**
+ * Collapsible General-sidebar "Content" section that computes H1 heading counts from crawlData.
+ * Reads crawlData and setHeadingsH1 from `@/store/GlobalCrawlDataStore`; writes the computed sections via setHeadingsH1.
+ * Section labels "HTTP URLs", "HTTPS URLs", "Mixed Content" and "Unsafe Cross-Origin Links" do not describe the H1 counts shown.
+ * Exports default memoized `Content` component. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import React, { useMemo, useEffect, memo, useState } from "react";

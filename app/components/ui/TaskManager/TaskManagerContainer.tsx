@@ -1,3 +1,9 @@
+/**
+ * Three-column task board (Todo, Doing, Completed) with a modal for adding tasks.
+ * Reads the page URL from sessionStorage on mount; the modal renders the Todo form.
+ * Default export TaskManagerContainer; prop strategy (string).
+ */
+
 "use client";
 import React, { useEffect, useState } from "react";
 import { FaCirclePlus } from "react-icons/fa6";

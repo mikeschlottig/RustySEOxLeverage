@@ -1,3 +1,10 @@
+/**
+ * Headings panel: each heading split into type and text, with duplicate count and an AI improve dialog.
+ * Default export HeadingsTable({ headings, sessionUrl, body }); sessionUrl and body are declared but not used.
+ * Calls invoke("get_headings_command", { aiHeadings }) debounced 300 ms; caches the result in sessionStorage.
+ * Publishes duplicate headings to the store "@/store/storeOnPageSeo" via setHeadings and reads Visible.headings from "@/store/Panes".
+ */
+
 // @ts-nocheck
 "use client";
 import useStore from "@/store/Panes";

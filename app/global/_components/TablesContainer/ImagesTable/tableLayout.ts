@@ -1,3 +1,9 @@
+/**
+ * Column widths, alignments and header labels for the Images table.
+ * Exports initialColumnWidths (7 entries), initialColumnAlignments (6 entries) and headerTitles (6 entries).
+ * The arrays are not length-matched; no code checks them against each other.
+ */
+
 // Column configurations
 export const initialColumnWidths = [
   "40px", // ID

@@ -1,3 +1,8 @@
+/**
+ * Column widths, alignments and header labels for the Keywords table (ID, anchor and URL columns).
+ * Exports initialColumnWidths, initialColumnAlignments and headerTitles, each with 3 entries.
+ */
+
 // Column configurations
 export const initialColumnWidths = [
   "30px", // ID

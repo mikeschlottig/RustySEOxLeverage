@@ -1,3 +1,8 @@
+/**
+ * Page for /ppc, the Google Ads simulator: a Loader, a fixed top bar with MenuDrawer, then AdDashboard.
+ * Renders AdDashboard inside SidebarProvider; this file itself fetches and stores no data.
+ */
+
 // @ts-nocheck
 "use client";
 export const dynamic = "force-static";

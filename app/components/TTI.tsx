@@ -1,3 +1,9 @@
+/**
+ * Metric card for TTI: Lighthouse interactive audit score as a percent, with a Poor/Average/Good label.
+ * Default export TtiEl({ stat, loading, url }); stat is the PageSpeed response read at lighthouseResult.audits.
+ * Clicking the "Time To Interation" label opens the pagespeed.web.dev report for url via openBrowserWindow.
+ */
+
 "use client";
 import React from "react";
 

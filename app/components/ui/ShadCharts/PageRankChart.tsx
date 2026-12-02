@@ -1,3 +1,9 @@
+/**
+ * Radial gauge of the domain rank value taken from pageRank[0].
+ * Shows "No page crawled" when the pageRank prop is falsy; the card date is the current date.
+ * Named and default export PageRankChart; prop pageRank (any).
+ */
+
 "use client";
 
 import { TrendingUp } from "lucide-react";

@@ -1,3 +1,9 @@
+/**
+ * Row action dropdown (Edit, View Details, Delete) for the GSC keyword table; Edit and View only log.
+ * Props keywordId and removeKeyword; Delete calls removeKeyword with the id as a string.
+ * Not rendered by the GSC row, whose menu cell is commented out.
+ */
+
 import React from "react";
 import { MoreHorizontal, Edit, Trash2, BarChart2 } from "lucide-react";
 import { Button } from "@/components/ui/button";

@@ -1,3 +1,9 @@
+/**
+ * Read-only summary panel for the Topic Modeling tool: URLs, pages, stop words, selector type and selectors.
+ * Props: string arrays for urls, pages, stopWords and selectors, a selectorType string, and optional uploaded-file info.
+ * Pure presentation with no state or side effects. Exports default `SummarySidebar`.
+ */
+
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 

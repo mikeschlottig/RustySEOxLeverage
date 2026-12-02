@@ -1,3 +1,9 @@
+/**
+ * Button group for server logs: upload dialog, clear-all-logs button, and settings dialog with five tabs.
+ * Clear-all resets the log-analysis and server-logs stores and shows a toast; it makes no Tauri call.
+ * Settings tabs: Domain, Content Taxonomies, Google IPs, Stored Logs, Projects; the GSC tab exists but its trigger is commented out.
+ */
+
 // @ts-nocheck
 import {
   Dialog,

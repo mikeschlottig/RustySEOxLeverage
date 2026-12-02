@@ -1,3 +1,9 @@
+/**
+ * Analytics panel that renders AnalyticsTable inside a fixed-height div.
+ * Defines handleGetGoogleAnalytics, which invokes the Tauri command `get_google_analytics_command`.
+ * That handler is never called from the rendered JSX. Default export Analytics().
+ */
+
 import { invoke } from "@tauri-apps/api/core";
 import AnalyticsTable from "./AnalyticsTable";
 

@@ -1,3 +1,9 @@
+/**
+ * Eight summary stat cards (impressions, clicks, CTR, average position, top keywords) for tracked keywords.
+ * Totals come from keywordsSummary rows (current_impressions, current_clicks, current_position, query).
+ * The change percentages are constants (12.5, -2.3, 0.8, 0.3, 0.4), set to 0 when the matching total is 0.
+ */
+
 // @ts-nocheck
 import {
   Eye,

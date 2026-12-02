@@ -1,3 +1,9 @@
+/**
+ * Collapsible "Pages Status Codes" section of the General sidebar: pages in the 2xx, 3xx, 4xx and 5xx ranges.
+ * Reads crawlData and setStatusCodes from `@/store/GlobalCrawlDataStore`; writes the status rows via setStatusCodes.
+ * Exports default memoized `StatusCodes` component. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import React, { useMemo, useState, useCallback, useEffect } from "react";

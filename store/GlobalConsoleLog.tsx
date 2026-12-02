@@ -1,3 +1,8 @@
+/**
+ * Global zustand store for the crawl console: crawler type, crawl flags, task count and AI log line.
+ * Exports default `useGlobalConsoleStore`; in memory only. `deepConsoleLog`, `setIsGlobalCrawling` and `setIsFinishedDeepCrawl` are set but not declared in the interface.
+ */
+
 // @ts-nocheck
 import { create } from "zustand";
 import { shallow } from "zustand/shallow";

@@ -1,3 +1,4 @@
+//! Module index for log-analyser helpers: declares its six submodules; contains no logic.
 pub mod browser_trim_name;
 pub mod check_hostname;
 pub mod country_extractor;

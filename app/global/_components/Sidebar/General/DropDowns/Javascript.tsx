@@ -1,3 +1,9 @@
+/**
+ * Collapsible Javascript section of the General sidebar: counts unique external and inline script entries.
+ * Reads crawlData from `@/store/GlobalCrawlDataStore` and writes { external, inline } via setJavascript, debounced 300 ms.
+ * Exports default memoized `Javascript` component. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import React, { useEffect, useMemo, useCallback } from "react";
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";

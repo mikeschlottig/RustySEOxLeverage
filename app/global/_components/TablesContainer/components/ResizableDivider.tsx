@@ -1,3 +1,9 @@
+/**
+ * Mouse-drag handle that sets the height of the bottom pane in TablesContainer.
+ * Props: onResize(newBottomHeight) and containerRef; the height is clamped to 100 px up to container minus 100 px.
+ * Document mouse listeners are attached only while dragging; no storage or network access.
+ */
+
 // @ts-nocheck
 import useCrawlStore from "@/store/GlobalCrawlDataStore";
 import type React from "react";

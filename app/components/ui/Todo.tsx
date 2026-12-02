@@ -1,3 +1,9 @@
+/**
+ * Modal form to create a task (title, description, types, priority) with the page URL shown read-only.
+ * Saves through updateTasks from the taskUtils module and localStorage key tasks; dispatches tasksUpdated.
+ * Default export Todo; props url, close and strategy. Holds a TodoItems drawer that is never opened here.
+ */
+
 import React, { useState, useEffect } from "react";
 import {
   Container,

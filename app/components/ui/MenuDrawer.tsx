@@ -1,3 +1,10 @@
+/**
+ * Header controls: page-switcher badge, RustySEO logo link, global keyboard shortcuts and onboarding sync.
+ * Tauri invoke: check_ai_model (saves result to localStorage AI-provider) and delete_config_folders_command.
+ * Ctrl+/ clears all localStorage; Ctrl+Shift+/ runs the full reset and reloads after 3 s.
+ * Also toggles panel DOM classes from the Panes store; default export MenuDrawer.
+ */
+
 // @ts-nocheck
 "use client";
 import { useEffect, useState } from "react";

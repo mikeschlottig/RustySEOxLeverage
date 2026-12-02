@@ -1,3 +1,9 @@
+/**
+ * Toast queue for the PPC dashboard (shadcn/react-hot-toast style): exports toast() and useToast().
+ * State lives in module memory: at most 5 toasts, and each dismissed toast is removed 5 s later.
+ * Nothing is persisted; every subscribed component re-renders from the same shared state.
+ */
+
 "use client";
 
 // Inspired by react-hot-toast library

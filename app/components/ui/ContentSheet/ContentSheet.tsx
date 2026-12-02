@@ -1,3 +1,9 @@
+/**
+ * shadcn/ui Sheet with fixed placeholder text ("Are you absolutely sure?") and no data wiring.
+ * Holds isOpen and selectedKws state plus a handleSelectedKWs setter; none of it reaches the output.
+ * Props children and keywords are accepted but not rendered. Default export ContentSheet({ children, keywords }).
+ */
+
 import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 import {

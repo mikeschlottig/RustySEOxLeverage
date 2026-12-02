@@ -1,3 +1,6 @@
+//! SQLite storage for deep-crawl batches (`deep_crawl_batches.db`) and URL diffs (`diff.db`).
+//! `Database` wraps an r2d2 pool over the `domain_crawl` table; bulk inserts run in 500-row chunks in one transaction.
+//! `analyse_diffs` and `clone_batched_crawl_into_persistent_db` use `current_crawl` and `previous_crawl` in `diff.db`.
 use directories::ProjectDirs;
 use r2d2::Pool;
 use r2d2_sqlite::SqliteConnectionManager;

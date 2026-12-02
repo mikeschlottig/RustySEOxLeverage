@@ -1,3 +1,9 @@
+/**
+ * Editable card for one ContentItem: keyword, title, description, ideas, URL, category, urgency, assignee.
+ * Exports ContentCard({ item, updateItem, removeItem, dragHandleProps }). Every field edit goes through updateItem;
+ * only the new-idea text and the date picker value are local state. Persistence happens in useContentItems.
+ */
+
 // @ts-nocheck
 import { useState } from "react";
 import { ContentItem } from "@/app/Hooks/useContentItems";

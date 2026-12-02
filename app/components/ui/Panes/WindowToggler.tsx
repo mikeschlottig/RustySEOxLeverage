@@ -1,3 +1,9 @@
+/**
+ * Grid of on/off toggles for each dashboard panel, backed by the Panes store toggleComponent action.
+ * Logs the Visible state on every render.
+ * Default export WindowSelector; takes no props.
+ */
+
 import useStore from "@/store/Panes";
 import React from "react";
 import { FaToggleOn, FaToggleOff } from "react-icons/fa";

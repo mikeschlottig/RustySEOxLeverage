@@ -1,3 +1,9 @@
+/**
+ * Metric card counting Lighthouse network-requests items (20 or fewer Good, 21 to 50 Average, more Poor).
+ * Default export NetworkRequests({ stat, loading, url }); stat is the PageSpeed response read at lighthouseResult.audits.
+ * The "View Detailed Report" link opens the pagespeed.web.dev report for the encoded url via openBrowserWindow.
+ */
+
 "use client";
 import React from "react";
 import { useDisclosure } from "@mantine/hooks";

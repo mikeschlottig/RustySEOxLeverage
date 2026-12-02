@@ -1,3 +1,9 @@
+/**
+ * Topic Modeling tool page: holds URL, page, stop-word and selector state and runs the analysis.
+ * Button click calls `performTopicModeling` (utils/topicModeling.ts) and shows the result via ResultsDisplay.
+ * Exports default `TopicModeling`. Changing the selector type clears the selectors list.
+ */
+
 "use client";
 
 import { useState } from "react";

@@ -1,3 +1,9 @@
+/**
+ * Settings panel that collects up to 8 content taxonomy names and saves them with the `set_taxonomies` command.
+ * Names are trimmed and lowercased; the list is also kept in localStorage under `taxonomies`.
+ * Submit calls `invoke('set_taxonomies', { newTaxonomies })` and closes the dialog in a finally block.
+ */
+
 // @ts-nocheck
 "use client";
 

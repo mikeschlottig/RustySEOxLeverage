@@ -1,3 +1,9 @@
+/**
+ * Dialog body for setting a site domain and a show-on-tables flag, both stored in localStorage.
+ * Validates input with a regex (no protocol, TLD of 2+ letters); Save writes both keys, then reloads.
+ * Reads the stored values on mount; the invoke and useRouter imports are present but unused.
+ */
+
 // @ts-nocheck
 "use client";
 

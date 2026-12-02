@@ -1,3 +1,10 @@
+/**
+ * Server-logs page: composes upload bar, timeline, summary widget and analyzer; listens to backend events.
+ * On mount calls `set_taxonomies` (from localStorage) and `fetch_google_ip_ranges`; listens for progress-update, log-analysis-chunk and log-analysis-complete.
+ * Ctrl+Shift+C calls `remove_all_logs_from_serverlog_db`, deleting stored logs with no confirmation.
+ * `setProgress` is used by a listener but never declared in this file; `PieChart` and `PieChartLogs` are imported but not exported by their source.
+ */
+
 // @ts-nocheck
 "use client";
 

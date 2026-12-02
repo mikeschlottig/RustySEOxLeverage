@@ -1,3 +1,9 @@
+/**
+ * Searchable popover that toggles which table columns are visible.
+ * Props: columns (Column[]), visibleColumns (accessor ids) and setVisibleColumns; only its open state is local.
+ * Rendered by Table.tsx in this directory. No store, storage or network access.
+ */
+
 import React from "react";
 import { Check, ChevronsUpDown } from "lucide-react";
 import { cn } from "@/lib/utils";

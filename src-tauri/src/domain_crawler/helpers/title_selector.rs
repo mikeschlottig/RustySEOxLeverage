@@ -1,3 +1,6 @@
+//! Extracts a page title from `<title>`, falling back to the first h1, the first h2, then title meta tags.
+//! Input: HTML string; output: `Option<Vec<TitleDetails>>` with one entry (`title`, byte length `title_len`). Pure.
+//! The meta fallback matches the `name` attribute only (`title` or `og:title`); `property="og:title"` is not matched.
 use scraper::{Html, Selector};
 use serde::{Deserialize, Serialize};
 

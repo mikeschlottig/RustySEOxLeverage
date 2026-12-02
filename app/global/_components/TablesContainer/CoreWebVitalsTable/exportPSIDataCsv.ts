@@ -1,3 +1,10 @@
+/**
+ * Exports PageSpeed Insights results to a CSV file through a native save dialog (Tauri dialog and fs plugins).
+ * exportPSIDataCSV(data): 18 columns read from data[i].psi_results.Ok[0] (desktop) and Ok[1] (mobile); missing values become "n/a".
+ * Side effects: message dialogs, save() for the path, writeTextFile for the file. Empty data shows an error and writes nothing.
+ * Only the URL column is quoted; other text values are written unescaped.
+ */
+
 // @ts-nocheck
 import { message, save } from "@tauri-apps/plugin-dialog";
 import { writeTextFile } from "@tauri-apps/plugin-fs";

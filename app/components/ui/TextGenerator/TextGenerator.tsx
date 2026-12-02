@@ -1,3 +1,8 @@
+/**
+ * Textarea with a 280-character limit and a Generate button that inserts a fixed placeholder string.
+ * No model or API call is made. Default export TextGenerator; takes no props.
+ */
+
 "use client";
 
 import { useState } from "react";

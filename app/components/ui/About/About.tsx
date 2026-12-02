@@ -1,3 +1,9 @@
+/**
+ * About panel: shows the app version (localStorage "app-version") and checks for updates.
+ * Default export About(). The update check invokes the Tauri command version_check_command and compares
+ * its github and local fields; when they differ, it shows a link to the GitHub releases page.
+ */
+
 // @ts-nocheck
 "use client";
 import React, { useEffect, useState } from "react";

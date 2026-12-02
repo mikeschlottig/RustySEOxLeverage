@@ -1,3 +1,10 @@
+/**
+ * General-sidebar Security section: HTTPS/HTTP counts, mixed content, unsafe anchors and inline scripts.
+ * Reads crawlData from `@/store/GlobalCrawlDataStore`; writes the computed sections via setSecurityData.
+ * The "Missing CORS" row is commented out. Exports default memoized `Security` component.
+ * `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import React, { useMemo, useEffect, memo, useState } from "react";

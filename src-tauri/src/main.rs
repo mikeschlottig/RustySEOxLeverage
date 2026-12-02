@@ -1,4 +1,7 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
+//! Tauri application entry point: registers plugins, managed state and the invoke handler for all commands.
+//! Startup in `main`: registers the user (`users::add_user`), clears the custom-search row, loads settings, and starts the crawler DBs.
+//! Defines the commands `crawl`, `fetch_page_speed` (70 s timeout), `get_genai`, `generate_ai_topics`, `add_api_key` (writes `api_keys.toml`) and `get_db_data`.
 
 use crate::domain_crawler::db_deep::db;
 use crate::domain_crawler::domain_commands;

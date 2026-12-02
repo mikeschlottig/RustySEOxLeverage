@@ -1,3 +1,9 @@
+/**
+ * Text field with an Add button for CSS classes, IDs or HTML tags in the Topic Modeling tool.
+ * Props: `selectorType` (class, id or other), `selectors` string[] and its setter.
+ * Exports default `SelectorInput`. Add calls setSelectors with a one-item array, replacing the list.
+ */
+
 import { useState } from "react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";

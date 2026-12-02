@@ -1,3 +1,6 @@
+//! Fetches one URL, collects its `<a href>` links plus the URL itself, returns them sorted and unique.
+//! Network: one GET via `reqwest::Client` with no explicit timeout; a non-2xx status returns Err. Prints each link to stdout.
+//! `dedup` runs before `sort`, so only adjacent duplicates are removed. The `CrawlResult` struct defined here is not used in this file.
 use reqwest::Client;
 use scraper::{Html, Selector};
 use serde::Serialize;

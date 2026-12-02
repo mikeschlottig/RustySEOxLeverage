@@ -1,3 +1,10 @@
+/**
+ * Settings panel that toggles DB log storage and lists, deletes or purges rows in the serverlog database.
+ * Tauri calls: `read_logs_from_db`, `delete_log_from_db` (id), `remove_all_logs_from_serverlog_db` (dbName "serverlog.db").
+ * localStorage keys `logsStorage` and `logsData`; `logsData` is removed when storage is switched off.
+ * Dispatches a synthetic StorageEvent on window whenever the saveLogs or logs state changes.
+ */
+
 // @ts-nocheck
 "use client";
 

@@ -1,3 +1,10 @@
+/**
+ * Google-bot frequency table: filters, sorts, paginates and CSV-exports per-path hits from the overview totals.
+ * Input is `data.totals.google_bot_page_frequencies`, merged per path (hits and bytes summed).
+ * Reads localStorage keys `domain` and `showOnTables`; export uses the Tauri `save`, `writeTextFile` and `message` APIs.
+ * Named export `WidgetTable` only.
+ */
+
 // @ts-nocheck
 import React, { useState, useEffect } from "react";
 import {

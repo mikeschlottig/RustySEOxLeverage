@@ -1,3 +1,9 @@
+/**
+ * Metric card for Speed Index: Lighthouse speed-index score as a percent, with a Poor/Average/Good label.
+ * Default export SpeedIndex({ stat, loading, url }); stat is the PageSpeed response read at lighthouseResult.audits.
+ * The footer value reads the "interactive" audit, not speed-index; clicking the label opens the report for url.
+ */
+
 "use client";
 import React from "react";
 

@@ -1,3 +1,10 @@
+/**
+ * Lists the keywords and topics from a topic-modeling run and offers a jsPDF download of them.
+ * Input: `results` prop with `keywords` and `topics` string arrays; renders two lists and a button.
+ * Side effect: the button calls jsPDF `save`, which downloads topic_modeling_results.pdf in the browser.
+ * Exports default `ResultsDisplay`. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import { Button } from "@/components/ui/button";
 import { jsPDF } from "jspdf";

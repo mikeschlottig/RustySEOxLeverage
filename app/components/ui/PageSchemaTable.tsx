@@ -1,3 +1,9 @@
+/**
+ * Page Schema panel: shows page JSON-LD and runs AI generate or improve via get_jsonld_command.
+ * The dialog renders PageSchemaAI; Schema Validator and Documentation both open the Google Rich Results test URL.
+ * Default export PageSchemaTable; props pageSchema, googleSchemaTestUrl, sessionUrl and body.
+ */
+
 // @ts-nocheck
 import React, { useEffect, useRef, useState } from "react";
 import { BsFiletypeJson, BsThreeDotsVertical } from "react-icons/bs";

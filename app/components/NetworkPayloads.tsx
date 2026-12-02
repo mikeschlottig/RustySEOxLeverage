@@ -1,3 +1,9 @@
+/**
+ * Metric card for large payloads: total-byte-weight score as a percent, with a Poor/Average/Good label.
+ * Default export NetworkPayload({ stat, loading, url }); the footer shows the audit displayValue.
+ * The footer link label is blank and clicking it opens the pagespeed.web.dev report for url via openBrowserWindow.
+ */
+
 "use client";
 import React from "react";
 

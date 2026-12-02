@@ -1,3 +1,9 @@
+/**
+ * Top bar showing a desktop or mobile icon and the domain name for the current crawl.
+ * Props domainWithoutLastPart, strategy.strategy and url (unused); Menu and TodoMenu are commented out.
+ * Default export SubBar; logs the strategy on change.
+ */
+
 import React, { useEffect } from "react";
 import { CgWebsite } from "react-icons/cg";
 import { FaDesktop, FaMobileAlt } from "react-icons/fa";

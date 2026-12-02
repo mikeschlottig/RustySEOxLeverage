@@ -1,3 +1,8 @@
+/**
+ * Shared TypeScript types for the TablesContainer tables: columns, rows, cells and tab data.
+ * Type-only module: Column, Data, ResizableColumnInstance, CellData and TabData; no runtime code.
+ */
+
 import type { ColumnInstance } from "react-table";
 
 export interface Column {

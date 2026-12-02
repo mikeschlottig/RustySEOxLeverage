@@ -1,3 +1,9 @@
+/**
+ * Keyword dropdown: copy the keyword, or open it in Google, Bing, Yahoo, Trends, Ubersuggest and others.
+ * Each search opens via openBrowserWindow; copy uses navigator.clipboard with a sonner toast.
+ * Default export TopicsMenu; props children and entry (object with a keyword field).
+ */
+
 import {
   DropdownMenu,
   DropdownMenuContent,

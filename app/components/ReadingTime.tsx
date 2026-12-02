@@ -1,3 +1,8 @@
+/**
+ * Reading-time card that displays the readingTime prop in minutes; the tooltip states 200 words per minute.
+ * Default export ReadingTimeEl({ readingTime }). Presentational only: no computation or data access here.
+ */
+
 "use client";
 import React from "react";
 

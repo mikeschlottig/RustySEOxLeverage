@@ -1,3 +1,10 @@
+/**
+ * Paginated, searchable keywords table with refresh and delete actions for keyword tracking.
+ * Tauri invokes: fetch_keywords_summarized_matched_command, refresh_keywords_data, delete_keyword_command.
+ * Emits the `keyword-tracked` Tauri event on delete; writes fetched rows to the `@/store/KWTrackingStore` store.
+ * Exports `KeywordsTableDeep`. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import { useState, useEffect, useCallback, useMemo } from "react";
 import { toast } from "sonner";

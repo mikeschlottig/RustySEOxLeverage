@@ -1,3 +1,10 @@
+/**
+ * Paginated server-log table: search, status/method/file-type/bot filters, row expansion, streamed CSV export.
+ * Reads `entries`, `overview`, `isLoading`, `error` from `useLogAnalysis`; publishes the filtered rows to `useCurrentLogs`.
+ * Filters are debounced 300 ms. CSV export uses Tauri `save` and `writeTextFile` in 10,000-row appends, then `message`.
+ * The eye toggle masks IPs after the first two octets or groups. Exports `LogAnalyzer`; its IP modal is app/serverlogs/_components/table/IpCheckModal.tsx.
+ */
+
 // @ts-nocheck
 import { useState, useEffect, useMemo, useCallback, useRef } from "react";
 import { debounce } from "lodash";

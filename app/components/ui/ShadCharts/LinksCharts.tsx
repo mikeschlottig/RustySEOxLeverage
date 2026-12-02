@@ -1,3 +1,9 @@
+/**
+ * Pie chart of on-page links split into external, internal and 404, with a totals footer.
+ * Writes the 404 links to the useOnPageSeo store via setSeoStatusCodes in an effect.
+ * Named and default export LinksChart; prop linkStatusCodes (array).
+ */
+
 // @ts-nocheck
 "use client";
 

@@ -1,3 +1,9 @@
+/**
+ * Mock topic-modeling function: logs its inputs, waits 2 seconds, and returns fixed keywords and topics.
+ * Inputs: urls, pages, stopWords, selectorType, selectors. Output: Promise of { keywords, topics }.
+ * Side effects: console.log and a 2-second setTimeout. No network or storage calls; output ignores inputs.
+ */
+
 export async function performTopicModeling(
   urls: string[],
   pages: string[],

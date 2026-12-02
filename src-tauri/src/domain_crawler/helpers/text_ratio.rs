@@ -1,3 +1,6 @@
+//! Computes body text length as a percentage of total HTML length for one page (`get_text_ratio`).
+//! Input: HTML string; output: `Option<Vec<TextRatio>>` with one entry (html_length, text_length, text_ratio). Pure.
+//! `html_length` is the length of the re-serialized DOM, not of the input string.
 use scraper::{Html, Selector};
 use serde::{Deserialize, Serialize};
 

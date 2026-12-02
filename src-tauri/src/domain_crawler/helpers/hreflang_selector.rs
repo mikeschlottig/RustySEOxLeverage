@@ -1,3 +1,5 @@
+//! Extracts `link[rel="alternate"][hreflang]` pairs (language code, URL) from an HTML string.
+//! Output: `Option<Vec<HreflangObject>>` via `select_hreflang`, None when empty. Pure, no I/O.
 use scraper::{Html, Selector};
 use serde::{Deserialize, Serialize};
 

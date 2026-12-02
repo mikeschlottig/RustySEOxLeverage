@@ -1,3 +1,5 @@
+//! Detects a page's language: `<html lang>` first, then `<meta http-equiv="Content-Language">`.
+//! `detect_language` returns `Option<String>`, None when neither is present. Pure, no I/O.
 use scraper::{Html, Selector};
 
 pub fn detect_language(body: &str) -> Option<String> {

@@ -1,3 +1,9 @@
+/**
+ * Vertical chain of redirect URLs from the Lighthouse redirects audit; the last hop is green.
+ * Shows "No Redirects Found" when the audit list is empty.
+ * Default export RedirectsTable; prop pageSpeed (any).
+ */
+
 import React from "react";
 import { FaLongArrowAltDown } from "react-icons/fa";
 

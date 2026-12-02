@@ -1,3 +1,9 @@
+/**
+ * Immer-backed zustand store for server-log analysis: entries, overview totals, loading, error, filters.
+ * Exports `useLogAnalysisStore` and the `useLogAnalysis` selector hook. In memory only; setLogData appends entries and sums counters across calls.
+ * unique_ips and unique_user_agents are summed across calls, not de-duplicated; Google-bot frequencies are merged by timestamp, IP and user agent.
+ */
+
 // @ts-nocheck
 import { create } from "zustand";
 import { immer } from "zustand/middleware/immer";

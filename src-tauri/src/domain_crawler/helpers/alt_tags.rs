@@ -1,3 +1,6 @@
+//! Collects `<img>` alt attributes from an HTML string into present, missing and total lists.
+//! Input: HTML `&str`. Output: `AltTags`. Pure, no I/O. A missing alt is stored as "" in
+//! `without_alt_tags` and `alt_tags_total`.
 use scraper::{Html, Selector};
 use serde::{Deserialize, Serialize};
 

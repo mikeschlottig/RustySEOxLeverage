@@ -1,3 +1,8 @@
+/**
+ * Small CSS spinner with a visually hidden "Loading..." label for status regions.
+ * Default export Spinner; takes no props.
+ */
+
 // @ts-nocheck
 
 const Spinner = () => {

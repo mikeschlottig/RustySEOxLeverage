@@ -1,3 +1,9 @@
+/**
+ * Screaming Frog-style configuration screen (spider, extraction, storage, export, API, system).
+ * Pure UI state: sections and controls use default values, with no invokes, storage or store access.
+ * The Save and Reset buttons have no handlers, so no setting is persisted or sent to the backend.
+ */
+
 "use client";
 
 import { useState } from "react";

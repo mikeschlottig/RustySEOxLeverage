@@ -1,3 +1,9 @@
+/**
+ * Topics tab: asks Tauri generate_ai_topics for keyword topics from the first body element and shows cards.
+ * Strips code fences and backslashes from the reply, then parses the first JSON array; empty list on error.
+ * Default export Component; prop bodyElements (string[]).
+ */
+
 // @ts-nocheck
 import { Card, CardContent } from "@/components/ui/card";
 import { invoke } from "@tauri-apps/api/core";

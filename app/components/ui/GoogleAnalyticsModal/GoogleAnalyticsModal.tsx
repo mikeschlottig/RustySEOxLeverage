@@ -1,3 +1,9 @@
+/**
+ * Modal input for a GA4 property ID, saved through the set_google_analytics_id Tauri command.
+ * Props onSubmit (unused) and close; a success toast and close run after the invoke resolves.
+ * The invoke has no try/catch, so a rejected call leaves an unhandled promise rejection.
+ */
+
 // @ts-nocheck
 "use client";
 import { invoke } from "@tauri-apps/api/core";

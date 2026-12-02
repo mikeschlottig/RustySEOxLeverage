@@ -1,3 +1,10 @@
+/**
+ * Bottom tab panel of the sidebar with Overview, Fixes and History tabs.
+ * Renders OverviewBottomSidePanel, FixesContainer and HistoryDomainCrawls; RobotsDomain and SitemapDomain
+ * panels are rendered but their tabs are commented out in the tab list.
+ * Exports default `BottomContainer`; takes no props.
+ */
+
 import { Tabs } from "@mantine/core";
 import HistoryDomainCrawls from "./BottomContainer/HistoryDomainCrawls";
 import OverviewBottomSidePanel from "./BottomContainer/OverviewBottomSidePanel";

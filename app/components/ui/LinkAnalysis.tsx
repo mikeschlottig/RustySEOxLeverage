@@ -1,3 +1,9 @@
+/**
+ * Link audit table for a crawled page with Total, Internal, External, Missing Anchor and 404 filters.
+ * Props: links (objects with status_code and is_external) and visibleLinks (rows of [url, anchor]).
+ * Visibility comes from the Panes store (Visible.links); filtering is local state only.
+ */
+
 import useStore from "@/store/Panes";
 import { useEffect, useState } from "react";
 import { PiLinkSimpleBold } from "react-icons/pi";

@@ -1,3 +1,9 @@
+/**
+ * Fixes panel: shows the description, fix advice and reference links for the issue selected in the Fixes store.
+ * Reads `fix` from `@/store/FixesStore` and matches it by title against FixesData.
+ * Shows a prompt when no fix is selected. Exports default `FixesContainer`.
+ */
+
 import { useFixesStore } from "@/store/FixesStore";
 import { FixesData } from "./FixesData";
 

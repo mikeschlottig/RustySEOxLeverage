@@ -1,3 +1,10 @@
+/**
+ * Technical SEO table of PageSpeed rows (date, device, URL, scores) with search, sort, export and clear.
+ * Default export PerformanceSection({ dbdata, crawl }). Scores at or below 0.5 are shown red, others green.
+ * Invokes call_gsc_match_url (per-URL query popup), generate_csv_command (CSV export through the Tauri save dialog and writeTextFile),
+ * and clear_table_command with table "results". The startDate and endDate state has no date input in the rendered JSX.
+ */
+
 // @ts-nocheck
 import React, { useState, useCallback, useEffect } from "react";
 import { MdFilterListAlt, MdOutlineInsertChart } from "react-icons/md";

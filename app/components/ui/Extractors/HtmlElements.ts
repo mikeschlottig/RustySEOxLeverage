@@ -1,3 +1,8 @@
+/**
+ * Static list of lowercase HTML element names offered as tag choices in the custom search selector.
+ * Exports htmlElements, a string array with no logic.
+ */
+
 export const htmlElements = [
   "a",
   "abbr",

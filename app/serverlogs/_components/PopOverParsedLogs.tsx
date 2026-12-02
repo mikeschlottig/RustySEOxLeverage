@@ -1,3 +1,9 @@
+/**
+ * Popover body summarising uploaded log batches: total entries, batch count and megabytes.
+ * Reads `uploadedLogFiles` from the server-logs global store; each batch needs names, time, individualSizes, totalSize.
+ * Display only: no Tauri calls and no store writes.
+ */
+
 // @ts-nocheck
 import { useServerLogsStore } from "@/store/ServerLogsGlobalStore";
 import {

@@ -1,3 +1,9 @@
+/**
+ * Images sub-table for the selected URL: a list of its images with a click-to-preview pane.
+ * Reads selectedTableURL[0].images.Ok from useGlobalCrawlStore; each row is [src, alt, size KB, , status].
+ * Clicking a row toggles it as selected; selection resets whenever selectedTableURL changes. No props, no network or storage calls.
+ */
+
 // @ts-nocheck
 import { useEffect, useState } from "react";
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";

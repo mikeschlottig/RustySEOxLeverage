@@ -1,3 +1,6 @@
+//! Fetches Google PageSpeed Insights Lighthouse results for one URL, for mobile and desktop, in parallel.
+//! Network: GET to googleapis.com runPagespeed v5 with the configured API key; whole batch capped at 30 seconds.
+//! Input: `Url` and `&Settings`; output: `Result<Vec<Value>, String>` of `lighthouseResult` objects. Empty when bulk is disabled.
 use crate::{
     domain_crawler::page_speed::model::{LighthouseResult, PsiResponse},
     Settings,

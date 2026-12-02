@@ -1,3 +1,10 @@
+/**
+ * Modal form that builds an HTML-tag extractor config and switches the crawler to Custom Search.
+ * Prop close runs after Apply. Only the HTML tab is enabled; CSS and regex panels are commented out.
+ * Side effects: sets the crawler type in the global stores and invokes store_custom_search with [config].
+ * Apply stays disabled until the tag and value fields are non-empty.
+ */
+
 // @ts-nocheck
 "use client";
 

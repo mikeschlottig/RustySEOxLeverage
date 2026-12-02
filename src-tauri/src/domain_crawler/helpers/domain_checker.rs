@@ -1,3 +1,4 @@
+//! Normalises a user-entered domain by prepending `https://` when no http(s) scheme is present.
 use url::Url;
 
 pub fn url_check(url: &str) -> String {

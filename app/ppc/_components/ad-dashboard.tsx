@@ -1,3 +1,9 @@
+/**
+ * Top-level state for the PPC ad simulator: ad list, selected ad and sidebar view.
+ * Persists the ads array as JSON under localStorage key "ads" on each change, and loads it on mount.
+ * Create, clone, save and delete update state and localStorage and show a toast; import does not toast.
+ */
+
 // @ts-nocheck
 "use client";
 

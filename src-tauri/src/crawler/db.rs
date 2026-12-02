@@ -1,3 +1,6 @@
+//! SQLite access for the crawler: crawl results, links, on-page SEO, GSC data and keyword tracking.
+//! Files live in the app data dir `db/`: crawl_results.db, links_crawled.db, on_page_seo.db, keyword_tracking.db.
+//! The one Tauri command here is `clear_table_command`; `clear_table` builds its SQL with `format!`, not parameters.
 use chrono::{NaiveDateTime, Utc};
 use directories::ProjectDirs;
 use rusqlite::{params, Connection, Result};

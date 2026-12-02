@@ -1,3 +1,9 @@
+/**
+ * Core Web Vitals line chart and per-metric averages built from the dbdata crawl-history array.
+ * Maps performance, fcp, lcp, tti, cls, tbt, speed_index and dom_size fields, sorted by date.
+ * Named export TechnicalChart; logs dbdata on every render.
+ */
+
 // @ts-nocheck
 "use client";
 

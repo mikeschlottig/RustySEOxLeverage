@@ -1,3 +1,9 @@
+/**
+ * System status panel: CPU core count, memory and swap usage, host name, OS and kernel versions.
+ * Invokes get_system on mount and every 5 seconds; the interval is cleared on unmount.
+ * Expects byte counts for totalMemory, usedMemory, totalSwap and usedSwap; formats them as GB.
+ */
+
 import { useEffect, useState } from "react";
 import { Card } from "@/components/ui/card";
 import { ScrollArea } from "@/components/ui/scroll-area";

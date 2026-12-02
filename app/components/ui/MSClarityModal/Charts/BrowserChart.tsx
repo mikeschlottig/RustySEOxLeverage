@@ -1,3 +1,9 @@
+/**
+ * Donut chart of sessions by browser (Chrome, Safari, Firefox, Edge, other) with a session total.
+ * Prop data: an array of name, sessions and icon; unknown names use the Other colour token.
+ * The icon field is typed but never rendered.
+ */
+
 // @ts-nocheck
 "use client";
 

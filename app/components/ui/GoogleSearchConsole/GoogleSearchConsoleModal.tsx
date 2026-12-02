@@ -1,3 +1,9 @@
+/**
+ * Credentials form for the Google Search Console API; saves via set_google_search_console_credentials.
+ * Requires project ID, client ID and secret, URL, property type, date range and row count before invoking.
+ * Prop close runs on success; the GitHub instructions link opens via openBrowserWindow.
+ */
+
 // @ts-nocheck
 "use client";
 import openBrowserWindow from "@/app/Hooks/OpenBrowserWindow";

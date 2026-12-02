@@ -1,3 +1,9 @@
+/**
+ * Task card: type chips, title, description, URL, priority, date, and a menu to change status or delete.
+ * Reads and writes the localStorage key tasks and dispatches the window event tasksUpdated.
+ * Default export TaskManagerContainerItem; prop data (task object).
+ */
+
 "use client";
 import React, { useEffect, useState } from "react";
 import { BiDotsVerticalRounded } from "react-icons/bi";

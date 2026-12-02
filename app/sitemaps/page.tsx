@@ -1,3 +1,9 @@
+/**
+ * Sitemap crawler page: takes a URL, calls Tauri `sitemap_crawl`, and reveals the returned links 300 ms apart.
+ * Expects `{ links, sitemap_xml }` back; `sitemap_xml` is stored in state but never rendered.
+ * Default export `Sitemap`; the URL input starts as https://markwarrior.dev.
+ */
+
 "use client";
 import React from "react";
 import { useState } from "react";

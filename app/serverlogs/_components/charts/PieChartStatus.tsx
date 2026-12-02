@@ -1,3 +1,9 @@
+/**
+ * Card with a bar chart of hard-coded January-to-June sample data; despite the file name, no pie chart.
+ * Exports only `PieChartStatus`, with no props and no data access.
+ * app/serverlogs/page.tsx imports `PieChart` and `PieChartLogs` from this file, which does not export them.
+ */
+
 "use client";
 
 import { TrendingUp } from "lucide-react";

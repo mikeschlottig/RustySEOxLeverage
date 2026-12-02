@@ -1,3 +1,10 @@
+/**
+ * Tabbed results panel for the global crawl: HTML, CSS, JS, link, image, keyword and CWV tables.
+ * Reads crawl data and visibility from zustand stores; writes tab state back through their setters.
+ * Derives JS, CSS, image, link, keyword and custom-search lists in memory; makes no network calls.
+ * The bottom pane (Details, Inlinks, Outlinks, Images, Schema, Headers) is resized by ResizableDivider.
+ */
+
 // @ts-nocheck
 import React, {
   useState,

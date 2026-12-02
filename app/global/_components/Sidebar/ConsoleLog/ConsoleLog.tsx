@@ -1,3 +1,10 @@
+/**
+ * Console-style status panel listing AI model, PSI, GA4, Clarity, GSC and crawl state, with an uptime timer.
+ * Tauri invokes on mount: get_ai_model, check_ai_model, load_api_keys, get_google_analytics_id, read_credentials_file, get_microsoft_clarity_command.
+ * Reads crawler and task state from `@/store/GlobalConsoleLog` and writes `aiModelLog` via setAiModelLog.
+ * Exports default `ConsoleLog`. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import { useEffect, useRef, useState, useMemo, useCallback } from "react";
 import { Badge } from "@/components/ui/badge";

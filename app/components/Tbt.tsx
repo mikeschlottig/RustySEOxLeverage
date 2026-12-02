@@ -1,3 +1,9 @@
+/**
+ * Metric card for TBT: Lighthouse total-blocking-time score as a percent, with a Poor/Average/Good label.
+ * Default export TbtEl({ stat, loading, url }); stat is the PageSpeed response read at lighthouseResult.audits.
+ * Clicking the "Blocking Time" label opens the pagespeed.web.dev report for url via openBrowserWindow.
+ */
+
 "use client";
 import React from "react";
 

@@ -1,3 +1,8 @@
+/**
+ * Horizontal bar chart of sessions per country, with the country name and count labelled on each bar.
+ * Prop data: an array of objects with name and sessions values.
+ */
+
 "use client";
 
 import { TrendingUp } from "lucide-react";

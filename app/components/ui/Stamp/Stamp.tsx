@@ -1,3 +1,9 @@
+/**
+ * Indexability badge: green when the first indexation entry is Indexable, red otherwise.
+ * Renders nothing when indexation is falsy; styles come from stamp.module.css.
+ * Default export StampEl; props indexation and hidden.
+ */
+
 import React from "react";
 import styles from "./stamp.module.css";
 

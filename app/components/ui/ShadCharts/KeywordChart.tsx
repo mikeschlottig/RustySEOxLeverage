@@ -1,3 +1,9 @@
+/**
+ * Radar chart of top keywords, with the leading keyword label in the footer.
+ * Prop keywords is typed string[] but is indexed as nested arrays (keywords[0][0][0]); url is unused.
+ * Named and default export KeywordChart.
+ */
+
 "use client";
 
 import { TrendingUp } from "lucide-react";

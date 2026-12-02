@@ -1,3 +1,10 @@
+/**
+ * Page for /global: Deep Crawl, Task Manager, GA4, Clarity, Power BI, Search Console, Tracking, Content.
+ * Invokes domain_crawl_command, get_url_diff_command and check_page_speed_bulk; listens for crawl_result.
+ * Uses sessionStorage (GlobalCrawldata, crawlNumber, CrawledLinks) and localStorage (powerBiUrl, PSIdetails).
+ * The Power BI tab renders an iframe only when powerBiUrl is set.
+ */
+
 // @ts-nocheck
 "use client";
 import React, { useEffect, useState, useMemo, useCallback } from "react";

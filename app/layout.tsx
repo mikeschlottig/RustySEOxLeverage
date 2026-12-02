@@ -1,3 +1,10 @@
+/**
+ * Root App Router layout: Roboto font, Mantine provider, top bar, chat bar, footer and page content.
+ * On mount reads dark-mode from localStorage and toggles the dark class on the html element.
+ * Invokes version_check_command; if local and GitHub versions differ, shows a release toast after 50 s.
+ * Mounts the Sonner Toaster on every route except /ppc.
+ */
+
 // @ts-nocheck
 "use client";
 export const dynamic = "force-static";

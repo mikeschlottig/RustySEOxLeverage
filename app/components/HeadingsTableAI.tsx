@@ -1,3 +1,9 @@
+/**
+ * Two-column table comparing the original page headings with AI-suggested headings, with copy buttons.
+ * Default export HeadingsTableAI({ aiHeadings, headings }); aiHeadings is split into lines and each line into type and text at ": ".
+ * Shows a prompt instead of the table when aiHeadings is empty. Copy uses navigator.clipboard and a sonner toast.
+ */
+
 // @ts-nocheck
 import React from "react";
 import { toast } from "sonner";

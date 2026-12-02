@@ -1,3 +1,9 @@
+/**
+ * Syntax-highlighted JSON view of the selected URL's `schema` (JSON-LD) field.
+ * Reads selectedTableURL[0].schema from useGlobalCrawlStore; a string value is JSON.parse'd and re-printed with 2-space indent.
+ * Logs console.error and shows "Invalid JSON-LD data" when parsing fails. Prop: height (px).
+ */
+
 // @ts-nocheck
 import React from "react";
 import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";

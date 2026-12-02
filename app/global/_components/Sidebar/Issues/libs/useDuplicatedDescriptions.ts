@@ -1,3 +1,9 @@
+/**
+ * Returns every crawl item whose `description` value appears more than once, flattened into one array.
+ * Pure function over the `arr` argument; no store, network or storage access.
+ * The `key` parameter is accepted but unused; grouping always uses `item.description`.
+ */
+
 // @ts-nocheck
 
 const useFindDuplicateDescriptions = (arr, key) => {

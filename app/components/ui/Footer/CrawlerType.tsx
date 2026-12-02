@@ -1,3 +1,10 @@
+/**
+ * Footer control that switches the crawler between Spider and Custom Search and toggles PageSpeed.
+ * Invokes toggle_page_speed_bulk with the new value and emits page-speed-bulk-toggled on mount.
+ * Saves PSI settings to localStorage key PSIdetails (apiKey, page_speed_crawl) when an apiKey exists.
+ * Crawler type lives in the global crawl store (setCrawlerType) and is mirrored to the console store.
+ */
+
 // @ts-nocheck
 "use client";
 import useCrawlStore from "@/store/GlobalCrawlDataStore";

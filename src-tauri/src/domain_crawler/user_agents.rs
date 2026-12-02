@@ -1,3 +1,5 @@
+//! Fixed list of 27 browser, crawler and device User-Agent strings returned by `agents()`.
+//! Consumed by the domain crawler HTTP client builder in `src-tauri/src/domain_crawler/helpers/links_status_code_checker.rs`. Pure data.
 pub fn agents() -> Vec<String> {
     vec![
         // Desktop Chrome (Various OS/versions)

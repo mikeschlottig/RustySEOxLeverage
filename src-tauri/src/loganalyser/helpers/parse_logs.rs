@@ -1,3 +1,7 @@
+//! Parses combined-format access-log text into `LogEntry` values with bot, browser and file tags.
+//! Input: whole log text; output: `Vec<LogEntry>`, with unmatched lines skipped and prints to stdout.
+//! Exports Tauri commands `set_taxonomies`, `get_taxonomies` and `fetch_google_ip_ranges`, which fill the static caches; an empty IP cache makes every entry unverified.
+//! `detect_file_type` maps any path not ending in "/" to HTML, so its Archive, Font and None branches are unreachable.
 use chrono::NaiveDateTime;
 use ipnet::IpNet;
 use once_cell::sync::Lazy;

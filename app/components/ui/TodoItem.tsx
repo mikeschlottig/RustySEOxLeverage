@@ -1,3 +1,9 @@
+/**
+ * Card for one task: title, priority badge, URL, type chips, date, device icon and a Mark or Delete menu.
+ * Presentational only; the parent supplies handleMarkCompleted and handleRemoveTask callbacks by id.
+ * Default export TodoItem.
+ */
+
 import React from "react";
 import { Title, Box, Group } from "@mantine/core";
 import { FaDesktop, FaMobileAlt } from "react-icons/fa";

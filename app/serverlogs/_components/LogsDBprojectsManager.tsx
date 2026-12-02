@@ -1,3 +1,10 @@
+/**
+ * Settings panel that creates, lists and deletes log projects and streams a project's logs for analysis.
+ * Tauri calls: `get_all_projects_command`, `create_project_command`, `delete_project_command` (id), `get_logs_by_project_name_command`.
+ * Analysis path: `get_logs_by_project_name_for_processing_command` streams `project-logs-batch` events, then `check_logs_command` runs per chunk.
+ * `mockProjectsData` is declared and never used; the default export is `ProjectsDBManager`.
+ */
+
 // @ts-nocheck
 "use client";
 

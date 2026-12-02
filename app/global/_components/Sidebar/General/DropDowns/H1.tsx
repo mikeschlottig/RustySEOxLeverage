@@ -1,3 +1,9 @@
+/**
+ * General-sidebar H1 section: counts H1 headings in crawlData, including duplicates and length.
+ * Reads crawlData and setHeadingsH1 from `@/store/GlobalCrawlDataStore`; writes the five computed sections via setHeadingsH1.
+ * Exports default memoized `H1` component. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import React, { useMemo, useEffect, memo, useState } from "react";

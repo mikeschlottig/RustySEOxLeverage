@@ -1,3 +1,9 @@
+/**
+ * Table of Lighthouse network-requests audit items (MIME type and URL) from a PageSpeed result.
+ * URLs are cut to 150 characters; visibility comes from the Panes store networkRequests flag.
+ * Default export NetworkRequestsTable; prop pageSpeed (any).
+ */
+
 import useStore from "@/store/Panes";
 import { BsHddNetwork } from "react-icons/bs";
 

@@ -1,3 +1,8 @@
+/**
+ * Renders a card showing an HTTP response code, or "N/A" when the res prop is falsy.
+ * Client component (the file starts with "use client"). Default export ResponseCodeEl({ res }).
+ */
+
 "use client";
 import React from "react";
 

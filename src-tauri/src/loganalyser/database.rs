@@ -1,3 +1,6 @@
+//! SQLite store for uploaded server logs and project names in `serverlog.db`, with Tauri commands.
+//! Tables: `server_logs` (date, project, filename, log as JSON text) and `projects` (unique name); opened via `crate::crawler::db::open_db_connection`.
+//! Most commands `unwrap` database errors, so a failing query panics; `get_logs_by_project_name_for_processing_command` emits `project-logs-batch`.
 use rusqlite::{params, Connection};
 use serde::{Deserialize, Serialize};
 use serde_json::Value;

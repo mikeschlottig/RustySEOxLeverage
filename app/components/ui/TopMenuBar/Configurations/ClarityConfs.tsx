@@ -1,3 +1,9 @@
+/**
+ * Connector settings panel for Microsoft Clarity: shows the saved endpoint and a masked key.
+ * Loads via the Tauri command get_microsoft_clarity_command; Show or Hide toggles the key.
+ * Default export ClarityConfs; takes no props.
+ */
+
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import {

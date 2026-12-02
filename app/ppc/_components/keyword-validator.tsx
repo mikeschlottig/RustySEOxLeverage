@@ -1,3 +1,9 @@
+/**
+ * Alert reporting whether every ad keyword appears in the ad copy, and listing any that are missing.
+ * Props: validationResults ({ valid, missingKeywords }) and adContent (Ad).
+ * Renders nothing when the ad has no keywords; green success alert when valid, red alert otherwise.
+ */
+
 // @ts-nocheck
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { AlertTriangle, Check } from "lucide-react";

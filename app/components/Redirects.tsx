@@ -1,3 +1,9 @@
+/**
+ * Metric card counting Lighthouse redirects audit items (0 Good, 1 to 3 Average, more Poor).
+ * Default export Redirects({ stat, loading, url }); stat is the PageSpeed response read at lighthouseResult.audits.
+ * The "View PageSpeed" link opens the pagespeed.web.dev report for url via openBrowserWindow.
+ */
+
 "use client";
 import React from "react";
 

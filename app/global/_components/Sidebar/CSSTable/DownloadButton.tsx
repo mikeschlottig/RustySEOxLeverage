@@ -1,3 +1,9 @@
+/**
+ * "Export" button for the CSS table; its label switches to "Loading..." while an Excel export is running.
+ * Props: `download` callback run on click. `loading` and `setLoading` are accepted but not used.
+ * Reads `isGeneratingExcel` from `@/store/GlobalCrawlDataStore`. Exports default `DownloadButton`.
+ */
+
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 
 const DownloadButton = ({ download, loading, setLoading }: any) => {

@@ -1,3 +1,9 @@
+/**
+ * Interactive bar chart of hard-coded desktop and mobile visitor counts, April to June 2024.
+ * Static `chartData` array; no props, no side effects.
+ * Exports `BarSeriesChart`; the two summary buttons switch which series is drawn.
+ */
+
 "use client";
 
 import * as React from "react";

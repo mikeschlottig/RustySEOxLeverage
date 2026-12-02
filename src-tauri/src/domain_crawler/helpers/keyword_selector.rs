@@ -1,3 +1,6 @@
+//! Extracts the top 10 (word, count) keywords from p, h1-h6 and a text via `extract_keywords`.
+//! Pure, no I/O. Drops stop words and words under 3 characters; words counted above 1555 are removed.
+//! `normalize_word` only lowercases; its suffix slices are no-ops (length minus 0).
 use regex::Regex;
 use scraper::{Html, Selector};
 use std::collections::{HashMap, HashSet};

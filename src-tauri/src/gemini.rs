@@ -1,3 +1,6 @@
+//! Gemini (gemini-1.5-flash-latest) REST client: prompts, Tauri commands and the on-disk API key store.
+//! Network: POST to generativelanguage.googleapis.com with the key as a query parameter; no explicit timeout.
+//! Side effects: reads and writes `gemini_api_key.json` in the rustyseo config dir; a missing key panics via `expect`. The `API_KEY` constant on line 7 is unused.
 use anyhow::{anyhow, Result};
 use directories::ProjectDirs;
 use reqwest;

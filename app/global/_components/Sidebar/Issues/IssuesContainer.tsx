@@ -1,3 +1,11 @@
+/**
+ * Issues tab table: counts 14 SEO problem types across crawlData and selects one to drive the detail view.
+ * Problem types: missing or duplicate titles and descriptions, title and description length limits,
+ * 404 and 500 responses, missing H1 and H2, low text ratio, missing schema, images over 100 KB.
+ * Writes the crawl store on row click: setIssueRow, setIssuesView, setGenericChart, setIssuesData; setIssues(total) in an effect.
+ * Also calls setFix from useFixesStore on click. The dark-mode localStorage value is stored but not rendered.
+ */
+
 // @ts-nocheck
 import React, { useEffect, useState, useMemo, useCallback } from "react";
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";

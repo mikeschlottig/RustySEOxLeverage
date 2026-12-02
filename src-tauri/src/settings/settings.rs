@@ -1,3 +1,6 @@
+//! Settings model and persistence: `Settings` is stored as `configs.toml` in the rustyseo config dir.
+//! `init_settings` loads or creates the file; `override_settings` merges a TOML fragment of known keys and rewrites the whole file.
+//! Tauri commands: `get_system` (sysinfo), `get_project_chunk_size_command`, `get_log_file_upload_size_command`, `delete_config_folders_command`, `open_config_folder_command`.
 use directories::ProjectDirs;
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};

@@ -1,3 +1,9 @@
+/**
+ * Full-screen loading overlay that rotates messages for 11 seconds on the first visit of a browser session.
+ * Calls Tauri `call_google_search_console` once per session; sessionStorage keys `sessionId` and `hasInitiallyLoaded` track state.
+ * Renders nothing on /global and shows "Reloading..." on /serverlogs.
+ */
+
 "use client";
 import { invoke } from "@tauri-apps/api/core";
 import { usePathname } from "next/navigation";

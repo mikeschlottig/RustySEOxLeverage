@@ -1,3 +1,10 @@
+/**
+ * Editor form for one ad: type, headlines, descriptions, keywords, final and display URLs, sitelinks.
+ * Local state is seeded from the ad prop; Save calls onSave and writes the ad to localStorage key "Ads".
+ * Limits: 15 headlines (30 characters each) and 4 descriptions (90 each); sitelinks show for search ads only.
+ * Keyword check runs on every change, matching headlines, descriptions and URLs via KeywordValidator.
+ */
+
 // @ts-nocheck
 "use client";
 

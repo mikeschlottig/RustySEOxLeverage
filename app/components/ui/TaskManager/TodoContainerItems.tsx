@@ -1,3 +1,9 @@
+/**
+ * Column of tasks filtered by status from localStorage key tasks, newest first.
+ * Refreshes on the tasksUpdated and storage window events and renders TaskManagerContainerItem cards.
+ * Default export TodoContainerItems; prop status (string).
+ */
+
 import React, { useEffect, useState } from "react";
 import TaskManagerContainerItem from "./TaskManagerContainerItem";
 import useGlobalConsoleStore from "@/store/GlobalConsoleLog";

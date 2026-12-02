@@ -1,3 +1,5 @@
+//! Extracts every `<meta name="robots">` content value from an HTML document into `MetaRobots`.
+//! Input: HTML string; output: `Option<MetaRobots>`, None when no robots meta tag exists. Pure parsing.
 use scraper::{Html, Selector};
 use serde::{Deserialize, Serialize};
 

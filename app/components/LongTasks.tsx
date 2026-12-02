@@ -1,3 +1,9 @@
+/**
+ * Metric card for long tasks: item count of the long-tasks audit (0 Good, 1 to 5 Average, more Poor).
+ * Default export LongTasks({ stat, loading, url }); stat is the PageSpeed response read at lighthouseResult.audits.
+ * Reads the "long-taks" key into percenLongTasks but never uses it.
+ */
+
 "use client";
 import React from "react";
 import { useDisclosure } from "@mantine/hooks";

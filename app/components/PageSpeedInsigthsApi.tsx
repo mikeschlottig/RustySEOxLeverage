@@ -1,3 +1,9 @@
+/**
+ * Dialog body that takes a Google PageSpeed Insights API key and saves it through the Tauri backend.
+ * Calls invoke("add_api_key", { key, apiType: "page_speed" }) then invoke("read_page_speed_bulk_api_key"); toasts via sonner.
+ * Props: close callback, called after every attempt. Input is a password field; the key is not validated.
+ */
+
 "use client";
 import { invoke } from "@tauri-apps/api/core";
 import React, { useState } from "react";

@@ -1,3 +1,9 @@
+/**
+ * Footer status popover with two tabs: the console Logs view and the SystemInfo panel.
+ * No props. Renders ConsoleLog and SystemInfo; the open flag is its only state.
+ * handleClick (invokes get_system) is defined but not wired to any control.
+ */
+
 import ConsoleLog from "@/app/global/_components/Sidebar/ConsoleLog/ConsoleLog";
 import {
   Popover,

@@ -1,3 +1,8 @@
+/**
+ * Zustand store for the bulk diff result: added and removed page lists, plus loading and error state.
+ * Exports `useDiffStore` with setBulkDiffData, clearDiffData, setLoading and setError. In memory only; nothing is persisted.
+ */
+
 import { create } from "zustand";
 
 interface DiffData {

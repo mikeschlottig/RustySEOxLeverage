@@ -1,3 +1,10 @@
+/**
+ * Images table: virtualized image rows with resizable, hideable columns and an Excel export.
+ * Props: rows (image tuples read by index: 0 URL, 1 alt text, 2 size in KB, 3 type, 4 status), tabName, rowHeight, overscan.
+ * Export: invoke("create_excel"), then Tauri save and writeFile. Empty rows show a toast and return.
+ * Row clicks only toggle the local highlight; the store lookup (setSelectedTableURL) is commented out.
+ */
+
 // @ts-nocheck
 "use client";
 import type React from "react";

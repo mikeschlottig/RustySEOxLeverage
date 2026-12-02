@@ -1,3 +1,5 @@
+//! Collects `src` attributes of `<iframe>` elements from an HTML string via `extract_iframe`.
+//! Output: `Option<Iframe>`, None when no iframe has a src. Pure, no I/O.
 use scraper::{Html, Selector};
 use serde::{Deserialize, Serialize};
 

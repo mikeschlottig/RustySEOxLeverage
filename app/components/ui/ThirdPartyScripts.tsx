@@ -1,3 +1,9 @@
+/**
+ * Table of Lighthouse third-party-summary entries: entity, main-thread time, transfer size, blocking time.
+ * Visibility comes from the Panes store scripts flag.
+ * Default export ThirdPartyScripts; prop pageSpeed (any).
+ */
+
 import useStore from "@/store/Panes";
 import { SiJavascript } from "react-icons/si";
 

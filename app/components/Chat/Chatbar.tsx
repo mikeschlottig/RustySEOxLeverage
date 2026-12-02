@@ -1,3 +1,9 @@
+/**
+ * "SEO CHAT" sidebar with hard-coded demo participants and messages; sending appends to local state only.
+ * Exports ChatBar(). Visibility and hide action come from the store "@/store/VisibilityStore"; position depends on pathname.
+ * Nothing is persisted or sent over invoke or the network. initialMessages reuses ids m1 and m2.
+ */
+
 // @ts-nocheck
 "use client";
 

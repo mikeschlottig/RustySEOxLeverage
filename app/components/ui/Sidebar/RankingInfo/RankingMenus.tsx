@@ -1,3 +1,9 @@
+/**
+ * Context menu for a search query: copy, track keyword, open Search Console, SERP and backlink links.
+ * Tauri invoke: add_gsc_data_to_kw_tracking_command; emits and listens for the keyword-tracked event.
+ * Default export RankingMenus; Ahrefs, Moz and Majestic items have no click handler.
+ */
+
 import openBrowserWindow from "@/app/Hooks/OpenBrowserWindow";
 import {
   DropdownMenu,

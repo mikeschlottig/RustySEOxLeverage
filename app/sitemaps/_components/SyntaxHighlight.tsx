@@ -1,3 +1,8 @@
+/**
+ * Renders sitemap text as a fixed-height block with one div per line; no syntax highlighting is applied.
+ * Splits the `sitemapContent` prop on newlines; default export `SitemapDisplay`.
+ */
+
 import React from "react";
 
 interface SitemapDisplayProps {

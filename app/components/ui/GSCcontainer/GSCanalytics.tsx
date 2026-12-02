@@ -1,3 +1,9 @@
+/**
+ * Google Search Console tab: shows the keyword table of rows stored in the local database.
+ * Invokes read_gsc_data_from_db_command when the refresh button is clicked, not on mount.
+ * Declares handlers for two other invokes (summary and matched keywords) that nothing calls.
+ */
+
 // @ts-nocheck
 "use client";
 

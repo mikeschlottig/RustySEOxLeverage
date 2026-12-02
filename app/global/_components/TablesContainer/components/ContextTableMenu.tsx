@@ -1,3 +1,9 @@
+/**
+ * Right-click menu for a table cell: copy the value, open it, or search it on other engines.
+ * Input: data (string), inserted unencoded into search and Search Console URLs.
+ * Copies with navigator.clipboard and a sonner toast; builds links only, with no fetches.
+ */
+
 // @ts-nocheck
 import {
   ContextMenu,

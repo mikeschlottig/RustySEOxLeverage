@@ -1,3 +1,9 @@
+/**
+ * Read-only summary of saved Search Console credentials: project, client, URL, search type, range and rows.
+ * Loads them with the Tauri command read_credentials_file; the client secret is masked by default but held in state.
+ * Default export SearchConsoleConfs; takes no props.
+ */
+
 // @ts-nocheck
 import { useEffect, useState } from "react";
 import { format } from "date-fns";

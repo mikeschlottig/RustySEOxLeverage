@@ -1,3 +1,9 @@
+/**
+ * Metric card for DOM size: Lighthouse dom-size score as a percent, plus its numericValue as the node count.
+ * Default export DomElements({ stat, loading, url }); labels use 80 for Good and 50 for Average (not the 70 used elsewhere).
+ * Clicking the card opens the pagespeed.web.dev report for url via openBrowserWindow.
+ */
+
 "use client";
 import React from "react";
 import { useDisclosure } from "@mantine/hooks";

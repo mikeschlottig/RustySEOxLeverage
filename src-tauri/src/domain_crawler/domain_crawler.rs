@@ -1,3 +1,7 @@
+//! Deep domain crawler: queue-driven crawl of links found on each page, with retries and per-page SEO checks.
+//! `crawl_domain` runs `process_url` per URL under a semaphore, emits Tauri events (`progress_update`, `crawl_result`,
+//! `crawl_complete`), batches results into `Database` over an mpsc channel, then rebuilds the diff tables.
+//! Network I/O via reqwest with exponential backoff; tuning comes from `AppState.settings`.
 use colored::*;
 use futures::stream::{self, StreamExt};
 use rand::Rng;

@@ -1,3 +1,9 @@
+/**
+ * Hook that builds the 33-item Passed or Failed checklist from the page-speed, SEO and content stores.
+ * Writes the performance metrics back to usePageSpeedStore via setGlobalPerformanceScore in an effect.
+ * Default export useGetChecks; returns { id, name, status } objects with status Passed or Failed.
+ */
+
 // @ts-nocheck
 import useOnPageSeo from "@/store/storeOnPageSeo";
 import usePageSpeedStore from "@/store/StorePerformance";

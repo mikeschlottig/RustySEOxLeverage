@@ -1,3 +1,8 @@
+/**
+ * Three-dot loading indicator that moves the active dot every 400 ms while a chat reply is pending.
+ * Default export ChatLoading(); takes no props and clears its interval on unmount. Purely visual.
+ */
+
 "use client";
 import { useState, useEffect } from "react";
 

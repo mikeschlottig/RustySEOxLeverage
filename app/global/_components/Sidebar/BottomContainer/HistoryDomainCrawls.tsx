@@ -1,3 +1,11 @@
+/**
+ * Crawl history list: saves each domain crawl through Tauri and shows past crawls with expandable details.
+ * Tauri invokes: create_domain_results_table, read_domain_results_history_table, create_domain_results_history.
+ * Listens for `progress_update` events; reads crawlData, issues, summary and crawlSessionTotalArray from `@/store/GlobalCrawlDataStore`.
+ * Exports default `HistoryDomainCrawls`. A new entry is saved whenever crawlSessionTotalArray length changes.
+ * `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import { invoke } from "@tauri-apps/api/core";

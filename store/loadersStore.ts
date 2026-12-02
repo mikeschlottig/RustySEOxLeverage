@@ -1,3 +1,8 @@
+/**
+ * Zustand store of named loading flags (`links`, `seoLoader` at start), with show, hide and toggle.
+ * Exports default `useLoaderStore`. Any name is accepted and added on first use. In memory only.
+ */
+
 import create from "zustand";
 
 type LoaderState = {

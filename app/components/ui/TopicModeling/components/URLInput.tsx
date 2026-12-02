@@ -1,3 +1,10 @@
+/**
+ * URL and page entry for the Topic Modeling tool: two text fields with Add buttons plus a .txt upload.
+ * Props: `urls` and `pages` string arrays with setters, and `setFileInfo` for the uploaded file.
+ * Uploaded lines are merged into both the URL list and the page list, de-duplicated with Set.
+ * Exports default `URLInput`.
+ */
+
 import { useState } from "react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";

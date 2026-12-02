@@ -1,3 +1,8 @@
+/**
+ * Sidebar shell: a fixed-width column with TopContainer above BottomContainer.
+ * Layout only: takes no props and reads no store; Tailwind classes set the width and spacing.
+ */
+
 import BottomContainer from "./BottomContainer";
 import TopContainer from "./TopContainer";
 

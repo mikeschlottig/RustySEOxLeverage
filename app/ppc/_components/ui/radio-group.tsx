@@ -1,3 +1,9 @@
+/**
+ * shadcn-style RadioGroup and RadioGroupItem wrappers around the Radix radio-group primitive.
+ * Client component; each item draws a lucide Circle indicator and merges class names with cn.
+ * Exports RadioGroup and RadioGroupItem only.
+ */
+
 "use client";
 
 import * as React from "react";

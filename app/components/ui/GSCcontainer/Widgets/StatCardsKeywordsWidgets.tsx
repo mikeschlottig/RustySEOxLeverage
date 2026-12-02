@@ -1,3 +1,8 @@
+/**
+ * Stat card for keyword summary widgets: icon, title, value, description and a signed percentage arrow.
+ * Exports StatCard. A non-negative differential shows an up arrow in green, otherwise a down arrow in red.
+ */
+
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { TypeIcon as type, LucideIcon } from "lucide-react";
 import { ArrowDownIcon, ArrowUpIcon } from "lucide-react";

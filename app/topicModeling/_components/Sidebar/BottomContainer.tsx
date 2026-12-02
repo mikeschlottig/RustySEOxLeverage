@@ -1,3 +1,8 @@
+/**
+ * Bottom half of the topic-modeling sidebar: a Mantine tab strip with placeholder tabs and no panels.
+ * Tabs are Domain, Improvements, Task and "boo"; no Tabs.Panel is defined, so the strip renders no content.
+ */
+
 import { Tabs } from "@mantine/core";
 
 const BottomContainer = () => {

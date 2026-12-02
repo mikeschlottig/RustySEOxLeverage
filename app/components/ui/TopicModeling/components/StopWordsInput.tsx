@@ -1,3 +1,10 @@
+/**
+ * Stop-word entry for the Topic Modeling tool: a text field plus a .txt file upload.
+ * Props: `stopWords` string[] with its setter, and `setFileInfo` for the uploaded file's name and type.
+ * File upload reads the file with FileReader (one word per line) and merges it into a de-duplicated list.
+ * Exports default `StopWordsInput`.
+ */
+
 import { useState } from "react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";

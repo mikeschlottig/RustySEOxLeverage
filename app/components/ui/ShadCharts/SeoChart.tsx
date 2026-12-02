@@ -1,3 +1,9 @@
+/**
+ * Radial gauge of the Lighthouse SEO category score from the seo prop, shown as a percentage.
+ * Logs the score to the console on every render.
+ * Named and default export SeoChart; prop seo (any).
+ */
+
 // @ts-nocheck
 "use client";
 

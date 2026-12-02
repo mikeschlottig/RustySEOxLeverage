@@ -1,3 +1,10 @@
+/**
+ * JavaScript table: virtualized ID and URL rows with resizable, hideable columns and an Excel export.
+ * Props: rows, tabName, rowHeight (default 41), overscan (default 18).
+ * Export: invoke("create_excel_two_cols"), then Tauri save and writeFile; isGeneratingExcel is set in useGlobalCrawlStore while it runs.
+ * Empty rows show a "No data to download" toast. URL-cell clicks do not write the store (setSelectedTableURL call is commented out).
+ */
+
 // @ts-nocheck
 import React, {
   useState,

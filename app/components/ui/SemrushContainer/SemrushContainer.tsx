@@ -1,3 +1,8 @@
+/**
+ * Static placeholder panel that shows the text SOON; it takes no props and loads no data.
+ * Default export SemrushContainer.
+ */
+
 const SemrushContainer = () => {
   return (
     <div className="h-[calc(100%-20rem)] flex items-center justify-center w-full">

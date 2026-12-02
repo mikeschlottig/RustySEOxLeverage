@@ -1,3 +1,10 @@
+/**
+ * Home page of the SEO audit: URL crawl, PageSpeed, link and image checks, and dashboard tabs.
+ * Invokes crawl, fetch_page_speed, check_link_status and get_db_data; results are kept in React state.
+ * Stores the last URL and crawl count in sessionStorage; reads powerBiUrl and dark-mode from localStorage.
+ * Ctrl+T opens the Todo modal; Diagnostics, Improvements, Task Manager and Crawl History tabs sit below.
+ */
+
 // @ts-nocheck
 "use client";
 export const dynamic = "force-static";

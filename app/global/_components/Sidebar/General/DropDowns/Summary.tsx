@@ -1,3 +1,9 @@
+/**
+ * Collapsible Summary section of the General sidebar: crawl-wide page, link and indexability totals.
+ * Reads crawlData from `@/store/GlobalCrawlDataStore`; a 300 ms debounced reducer counts links and indexable pages.
+ * Writes the totals via setSummary. Exports default memoized `Summary` component. `@ts-nocheck` disables type checking.
+ */
+
 // @ts-nocheck
 import React, {
   useMemo,

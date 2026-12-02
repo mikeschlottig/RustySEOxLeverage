@@ -1,3 +1,9 @@
+/**
+ * TanStack table of Google Search Console query rows with search, pagination and colour-coded position.
+ * Props: gscData rows (query, url, impressions, clicks, ctr, position, date); search matches query or url.
+ * Position colour: green up to 1.9, blue up to 10, red above 10. Pagination defaults to 100 rows.
+ */
+
 // @ts-nocheck
 import React, { useState, useEffect, useRef } from "react";
 import {

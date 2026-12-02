@@ -1,3 +1,10 @@
+/**
+ * Virtualized crawl table with column picker, column resize, Excel/CSV export and link lookup.
+ * Props: rows (crawl page objects) and tabName; the 21 columns come from tableLayout.ts.
+ * Export of 3000 rows or fewer invokes create_excel_main_table and writes the bytes; more uses generateCSV.
+ * Clicking a URL cell stores that page and its inlinks and outlinks in the global store.
+ */
+
 // @ts-nocheck
 "use client";
 

@@ -1,3 +1,9 @@
+/**
+ * General tab body: a scrollable stack of the sidebar's crawl summary drop-down sections.
+ * Takes no props and reads no store directly; each child drop-down reads its own data.
+ * Content and Iframes drop-downs are imported but commented out in the JSX.
+ */
+
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import React, { useEffect } from "react";
 import Summary from "./DropDowns/Summary";

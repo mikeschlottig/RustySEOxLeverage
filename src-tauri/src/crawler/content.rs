@@ -1,3 +1,6 @@
+//! Text analysis for the crawler: word counts, keywords, reading level, text ratio and Google SERP scraping.
+//! Defines the Tauri commands `scrape_google_headings_command` and `fetch_google_suggestions`; both send reqwest GETs to google.com.
+//! The text helpers take parsed `scraper::Html` or strings; no SQLite access.
 use html2text::from_read;
 use regex::Regex;
 use reqwest;

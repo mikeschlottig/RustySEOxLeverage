@@ -1,3 +1,6 @@
+//! Fetches `robots.txt` relative to a base URL over HTTP and returns the raw body as a one-element vector.
+//! Network: one GET per call through a new `reqwest::Client` with no explicit timeout and no retry.
+//! Returns None on any send error, a non-200 status or an empty body.
 use reqwest::Client;
 use url::Url;
 

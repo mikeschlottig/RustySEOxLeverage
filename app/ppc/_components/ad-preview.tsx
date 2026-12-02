@@ -1,3 +1,9 @@
+/**
+ * Ad preview panel: single-ad view with Search, YouTube and Mobile tabs, plus a grid of all ads.
+ * Props: ad, allAds and onSelectAd; headlines show four at a time with previous and next controls.
+ * A 3-second timer auto-rotates headlines and descriptions only when the ad has more than 4 headlines.
+ */
+
 // @ts-nocheck
 "use client";
 

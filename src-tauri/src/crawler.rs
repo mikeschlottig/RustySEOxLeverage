@@ -1,3 +1,6 @@
+//! Crawls one URL into a `CrawlResult` of SEO fields via `crawl`, plus PageSpeed Insights calls.
+//! Network I/O: HTTP GETs for the page, its `<img>` files, Google PageSpeed, and robots/sitemap helpers.
+//! Writes through `db::` to SQLite; `get_page_speed_insights` falls back to a Google API key hard-coded here.
 // Import necessary modules and dependencies
 use directories::ProjectDirs;
 use dotenv::dotenv;

@@ -1,3 +1,8 @@
+/**
+ * Wrapper that renders the Microsoft Clarity dashboard tab (ClarityDashboard in MSCLarityTab).
+ * No props or state; default export ClarityContainer.
+ */
+
 import ClartyDashboard from "./MSCLarityTab";
 
 const ClarityContainer = () => {

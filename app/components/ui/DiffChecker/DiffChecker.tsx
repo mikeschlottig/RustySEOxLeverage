@@ -1,3 +1,10 @@
+/**
+ * Compares the previous and current crawl and lists URLs added and removed between them.
+ * No props. Reads useDiffStore and invokes get_url_diff_command when no diff is cached.
+ * Shows a mismatch panel instead when the previous and current crawl root URLs differ.
+ * Sorts diff.added.pages and diff.removed.pages in place during render.
+ */
+
 // @ts-nocheck
 import { useEffect } from "react";
 import { FileDiff, Calendar, Worm } from "lucide-react";

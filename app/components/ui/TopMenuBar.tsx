@@ -1,3 +1,10 @@
+/**
+ * Application menu bar (File, View, Tasks, Reports, Tools, Connectors, Crawlers, Extractors, Help).
+ * Opens connector, settings, diff and modal dialogs; invokes Tauri for CSV export and config files.
+ * CSV save goes through the dialog and fs plugins; reads and writes localStorage dark-mode and onboarding.
+ * Default export TopMenuBar; takes no props.
+ */
+
 // @ts-nocheck
 "use client";
 import {

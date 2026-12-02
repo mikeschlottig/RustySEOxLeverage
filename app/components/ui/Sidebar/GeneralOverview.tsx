@@ -1,3 +1,9 @@
+/**
+ * Checklist sidebar tab: getChecks() results grouped as Core Web Vitals, SEO and Content, with totals.
+ * Writes the passed and failed lists to usePageSpeedStore setChecksData and sessionStorage key score.
+ * Default export GeneralOverview; props pageSpeed, loading, pageTitle and urlLength.
+ */
+
 // @ts-nocheck
 import React, { useCallback, useEffect } from "react";
 import Link from "next/link";

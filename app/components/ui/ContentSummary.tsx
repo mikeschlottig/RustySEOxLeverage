@@ -1,3 +1,10 @@
+/**
+ * Content-analysis panel: reading time, word count, reading level, text ratio, media, top keywords.
+ * Default export ContentSummary (React.FC) taking keywords, wordCount, readingTime, readingLevelResults, htmlToTextRatio, pageTitle, video.
+ * Writes the zustand stores "@/store/storeContent" and "@/store/storeOnPageSeo"; calls invoke("get_genai", { query: pageTitle[0] }).
+ * Keyword clicks update selectedKws local state, which is never rendered.
+ */
+
 // @ts-nocheck
 import { useOllamaStore } from "@/store/store";
 import useOnPageSeo from "@/store/storeOnPageSeo";

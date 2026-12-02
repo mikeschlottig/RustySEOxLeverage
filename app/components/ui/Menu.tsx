@@ -1,3 +1,9 @@
+/**
+ * Reporting dropdown (Mantine Menu) listing Settings, Messages, Gallery, Search, Transfer and Delete items.
+ * Menu items have no onClick handlers, so the component renders only and performs no actions.
+ * Default export MenuEl; takes no props.
+ */
+
 "use client";
 import { Menu, Text, rem } from "@mantine/core";
 import {

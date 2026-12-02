@@ -1,3 +1,9 @@
+/**
+ * React hook holding the content-planner item list, persisted to localStorage under "contentItems".
+ * Exports useContentItems() returning { items, addItem, updateItem, onDragEnd, removeItem }, and the ContentItem interface.
+ * Reads localStorage once on init (JSON.parse, no try/catch) and writes it on every items change.
+ */
+
 import { useState, useEffect } from "react";
 import { DropResult } from "react-beautiful-dnd";
 

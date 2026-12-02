@@ -1,3 +1,9 @@
+/**
+ * Export button for the JavaScript table; calls the injected `download` prop on click.
+ * Reads isGeneratingExcel from useGlobalCrawlStore to show "Loading..." instead of "Export".
+ * The `loading` and `setLoading` props are accepted but unused.
+ */
+
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 
 const DownloadButton = ({ download, loading, setLoading }: any) => {

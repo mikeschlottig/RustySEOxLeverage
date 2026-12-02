@@ -1,3 +1,9 @@
+/**
+ * Table of tracked keywords with search, sortable headers and current-versus-initial deltas.
+ * Props keywords, removeKeyword, requestSort, sortConfig and keywordIds; search matches the keyword text.
+ * Delta arrows compare current impressions, clicks and position with their initial values.
+ */
+
 import React, { useState } from "react";
 import {
   useReactTable,

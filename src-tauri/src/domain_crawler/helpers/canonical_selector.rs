@@ -1,3 +1,5 @@
+//! Extracts `link[rel='canonical']` href values from an HTML string via `get_canonical`.
+//! Input: HTML `&str`. Output: `Option<Canonicals>`, None when no canonical link has an href. Pure, no I/O.
 use scraper::{Html, Selector};
 
 pub struct Canonicals {

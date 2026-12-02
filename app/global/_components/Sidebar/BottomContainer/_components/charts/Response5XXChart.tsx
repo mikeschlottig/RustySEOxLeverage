@@ -1,3 +1,9 @@
+/**
+ * Pie chart of the count in issuesData for 5XX responses, against all crawled pages.
+ * Reads crawlData, javascript, css, issuesData and issuesView from `@/store/GlobalCrawlDataStore`; no Tauri calls.
+ * Slices are labelled "5XX" and "200". Exports default `Response5XXChart`. `@ts-nocheck` disables type checking.
+ */
+
 // @ts-nocheck
 "use client";
 import * as React from "react";

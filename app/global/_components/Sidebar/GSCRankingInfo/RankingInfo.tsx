@@ -1,3 +1,11 @@
+/**
+ * Google Search Console query table for the selected URL: queries with clicks, impressions and position.
+ * Tauri invoke on mount: get_search_console_credentials (stored as credentials). The data fetch is commented out,
+ * so matchedData is never set and the component always renders "No data available".
+ * Reads `selectedTableURL` from `@/store/GlobalCrawlDataStore`. Exports default `RankingInfo`.
+ * `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import { invoke } from "@tauri-apps/api/core";
 import React, { useState, useEffect } from "react";

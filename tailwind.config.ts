@@ -1,3 +1,8 @@
+/**
+ * Tailwind CSS config: class-based dark mode, content globs, brand and sky palettes, accordion animations.
+ * Default export `config` typed as `Config`, loading the `tailwindcss-animate` plugin. Read at build time only.
+ */
+
 import type { Config } from "tailwindcss";
 
 const config: Config = {

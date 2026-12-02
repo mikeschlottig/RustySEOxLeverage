@@ -1,3 +1,6 @@
+//! Tauri commands for the PageSpeed bulk setting: import the API key, read state, toggle the flag.
+//! Commands: `read_page_speed_bulk_api_key`, `check_page_speed_bulk` (returns the key to the caller) and `toggle_page_speed_bulk`.
+//! Side effects: reads `api_keys.toml` from the rustyseo config dir; writes via `settings::settings::override_settings`; emits `page-speed-bulk-toggled`.
 use std::{collections::HashMap, fs, path::PathBuf};
 
 use directories::ProjectDirs;

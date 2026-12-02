@@ -1,3 +1,7 @@
+//! Google, Clarity and site-fetch helpers: OAuth credentials, GSC and GA4 calls, robots/sitemap, link checks.
+//! Writes `client_secret.json`, `ga_id.json`, `clarity.toml` (data dir) and `api_keys.toml` (config dir); tokens cached to disk.
+//! Tauri commands: `load_api_keys`, `read_credentials_file`, `set_google_analytics_id`, `get_google_analytics_id`.
+//! Several paths `expect`/`unwrap` on missing config, so they panic rather than return an error.
 use chrono::Utc;
 use directories::ProjectDirs;
 use google_sheets4::api::Response;

@@ -1,3 +1,10 @@
+/**
+ * Fixed top bar with the domain URL input and Crawl button; submits the lowercased URL to `handleDomainCrawl`.
+ * Store reads: `@/store/GlobalCrawlDataStore` (`domainCrawlLoading`, `setCrawlData`) and `@/store/loadersStore`.
+ * Enter key and the Crawl button both trigger the crawl; the spinner replaces "Crawl" while loading.
+ * Exports default `InputZone`. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 "use client";
 import MenuDrawer from "@/app/components/ui/MenuDrawer";

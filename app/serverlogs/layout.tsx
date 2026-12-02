@@ -1,3 +1,8 @@
+/**
+ * Route layout for /serverlogs: forces static rendering and wraps the page in a full-height main element.
+ * Imports `MenuDrawer` but never renders it.
+ */
+
 export const dynamic = "force-static";
 import MenuDrawer from "../components/ui/MenuDrawer";
 

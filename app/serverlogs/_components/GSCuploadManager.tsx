@@ -1,3 +1,9 @@
+/**
+ * Excel (.xlsx) upload panel that sends file bytes to the Rust `process_excel_file` command and previews rows.
+ * Selected files are kept in component state only; nothing is persisted.
+ * Preview shows the first 10 rows of the returned `data` array; the `closeDialog` prop is accepted but never called.
+ */
+
 // @ts-nocheck
 "use client";
 

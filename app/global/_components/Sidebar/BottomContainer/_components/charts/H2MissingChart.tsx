@@ -1,3 +1,9 @@
+/**
+ * Pie chart of the count in issuesData for pages with a missing H2 heading, against all crawled pages.
+ * Reads crawlData, javascript, css, issuesData and issuesView from `@/store/GlobalCrawlDataStore`; no Tauri calls.
+ * Slices are labelled "Missing" and "Contains". Exports default `H2MissingChart`. `@ts-nocheck` disables type checking.
+ */
+
 // @ts-nocheck
 "use client";
 import * as React from "react";

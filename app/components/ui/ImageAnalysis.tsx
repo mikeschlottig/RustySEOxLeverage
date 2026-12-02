@@ -1,3 +1,9 @@
+/**
+ * Image audit table for a crawled page: thumbnail, alt text, size, and counts with and without alt text.
+ * Prop images (link, alt_text, size_mb); writes the images without alt text to the onPageSeo store.
+ * Visibility comes from the Panes store (Visible.images); clicking a link opens it via openBrowserWindow.
+ */
+
 import openBrowserWindow from "@/app/Hooks/OpenBrowserWindow";
 import useStore from "@/store/Panes";
 import useOnPageSeo from "@/store/storeOnPageSeo";

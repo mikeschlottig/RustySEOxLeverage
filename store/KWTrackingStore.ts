@@ -1,3 +1,8 @@
+/**
+ * Persisted zustand store for tracked keyword rows: impressions, clicks and position, current and initial.
+ * Exports `useKeywordsStore`; `setKeywords` replaces the list. Only `keywords` is saved, under localStorage key `keywords-storage`.
+ */
+
 // store/keywordsStore.ts
 import { create } from "zustand";
 import { persist } from "zustand/middleware";

@@ -1,3 +1,9 @@
+/**
+ * Footer crawl progress bar and counter driven by Tauri progress_update events.
+ * Listens for progress_update (crawled_urls, percentage, total_urls) and unlistens on unmount.
+ * Writes the total URL count to the global crawl store through setTotalUrlsCrawled.
+ */
+
 // @ts-nocheck
 import { useEffect, useState, useCallback, memo } from "react";
 import { listen } from "@tauri-apps/api/event";

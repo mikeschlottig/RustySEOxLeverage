@@ -1,3 +1,8 @@
+/**
+ * Bar chart of sessions per device type, one bar per entry with the name on the x axis.
+ * Prop data: an array of objects with name and sessions values; the trend footer is commented out.
+ */
+
 "use client";
 
 import { TrendingUp } from "lucide-react";

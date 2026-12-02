@@ -1,3 +1,10 @@
+/**
+ * Image optimizer page: resizes one dropped image and converts it to JPG, PNG, WebP and JPEG via Tauri.
+ * Calls handle_image_conversion once per format with base64 bytes, quality, width and height.
+ * Results are data: URLs in state; Download writes the chosen file with plugin-fs after a save dialog.
+ * The format selector is not read by the conversion step; all four formats are always produced.
+ */
+
 // @ts-nocheck
 "use client";
 

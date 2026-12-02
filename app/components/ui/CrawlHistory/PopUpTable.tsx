@@ -1,3 +1,9 @@
+/**
+ * Table of Search Console query rows (query, clicks, impressions, CTR, position) with search and column sort.
+ * Default export PopUpTable({ data }); data is an array of { query, clicks, impressions, ctr, position, url } rows.
+ * Rows are de-duplicated by query, keeping the first occurrence. The heading shows data[0].url.
+ */
+
 // @ts-nocheck
 import React, { useState, useMemo } from "react";
 

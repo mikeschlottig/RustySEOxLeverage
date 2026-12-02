@@ -1,3 +1,5 @@
+//! Tauri command `export_to_excel_command`: writes every table of `crawl_results.db` to `data.xlsx`.
+//! Output path is the relative `data.xlsx` in the process working directory; the command discards the Result and the save error.
 use crate::crawler::db::open_db_connection;
 use rusqlite::{Connection, Result};
 use rust_xlsxwriter::{Workbook, Worksheet};

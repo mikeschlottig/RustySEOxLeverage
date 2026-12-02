@@ -1,3 +1,9 @@
+/**
+ * Floating Google Crawler panel: scrapes Google headings or fetches suggestions for keywords via Tauri.
+ * Invokes scrape_google_headings_command and fetch_google_suggestions; visibility from the VisibilityStore serpKeywords flag.
+ * Default export KeywordSearch.
+ */
+
 // @ts-nocheck
 "use client";
 

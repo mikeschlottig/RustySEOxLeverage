@@ -1,3 +1,9 @@
+/**
+ * Builds a LinkedIn Post Inspector URL for a page URL; the default export returns null on error.
+ * Input is percent-encoded with encodeURIComponent and appended to linkedin.com/post-inspector/inspect/.
+ * Pure string construction; the only side effect is console.error on failure.
+ */
+
 "use client";
 function replaceDoubleSlash(originalURL: any) {
   try {

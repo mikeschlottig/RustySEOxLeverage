@@ -1,3 +1,4 @@
+//! Module index for the domain-crawler SEO extractors: declares the 32 helper submodules; contains no logic.
 pub mod alt_tags;
 pub mod anchor_links;
 pub mod blocked_robots;

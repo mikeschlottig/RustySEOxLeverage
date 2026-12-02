@@ -1,3 +1,10 @@
+/**
+ * Terminal-style card that reverse-looks-up an IP's hostname and offers copy buttons and a check-host.net link.
+ * Calls Tauri `invoke('reverse_lookup', { ip })` on mount; the hostname and then the IP are typed out character by character.
+ * Copy buttons use navigator.clipboard; "MORE INFO" opens check-host.net/ip-info for the IP.
+ * Exports `IpDisplay({ ip, close })`; the file name does not match the export.
+ */
+
 // @ts-nocheck
 "use client";
 

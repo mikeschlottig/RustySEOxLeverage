@@ -1,3 +1,9 @@
+/**
+ * Static catalogue of SEO issues (title, description, fix advice, reference links) for the Fixes panel.
+ * Exports `FixesData`, an array of { id, title, description, fixes, links } objects; one per issue.
+ * Pure data with no imports, network calls or store access.
+ */
+
 export const FixesData = [
   {
     id: 1,

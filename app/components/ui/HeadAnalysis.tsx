@@ -1,3 +1,9 @@
+/**
+ * Head panel for a crawled page: favicon, title, description, canonical, hreflang, OpenGraph and indexing.
+ * Props are crawl fields (pageTitle, pageDescription, canonical, hreflangs, indexation and so on).
+ * Shown per Panes store Visible.head; double-click toggles the body and saves HeadIsHidden in localStorage.
+ */
+
 // @ts-nocheck
 import { TagIcon } from "lucide-react";
 import { Collapse, Box, Group } from "@mantine/core";

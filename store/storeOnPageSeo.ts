@@ -1,3 +1,8 @@
+/**
+ * Zustand store for the current page's on-page SEO results: title, description, canonical, schema, headings.
+ * Exports default `useOnPageSeo` with a `seoLoading` flag and one setter per field. In memory only; fields start as null, and seoLoading as false.
+ */
+
 import create from "zustand";
 
 // Define TypeScript interface for the state

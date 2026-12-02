@@ -1,3 +1,11 @@
+/**
+ * Inner-links detail table: each row is an internal link from data[1] pointing at data[0].url.
+ * Columns: ID, From (row url), To (data[0].url), Anchor Text and Status, looked up in each row's inoutlinks_status_codes.internal.
+ * Props: data (array of page objects) and height (px). Default export: React.memo(InnerLinksDetailsTable).
+ * Export button writes a CSV via Tauri save and writeTextFile. Adds column-resize handles by DOM manipulation.
+ * Reads localStorage "dark-mode" on mount (logged only). Throws if data has a single entry, because data[1] is then undefined.
+ */
+
 // @ts-nocheck
 import React, { useEffect, useRef, useCallback } from "react";
 import { message, save } from "@tauri-apps/plugin-dialog";

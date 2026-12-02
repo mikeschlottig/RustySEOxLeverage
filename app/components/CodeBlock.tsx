@@ -1,3 +1,8 @@
+/**
+ * Renders a code string as highlighted JavaScript (react-syntax-highlighter, Prism, solarizedlight).
+ * Default export CodeBlock({ code }); performs no formatting or validation.
+ */
+
 // @ts-nocheck
 import React from "react";
 import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";

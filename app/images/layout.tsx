@@ -1,3 +1,8 @@
+/**
+ * Layout for the /images route: a top bar holding MenuDrawer above the page content.
+ * Static export (dynamic = force-static); the main element carries a -mt-20 top margin.
+ */
+
 export const dynamic = "force-static";
 import MenuDrawer from "../components/ui/MenuDrawer";
 

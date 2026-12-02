@@ -1,3 +1,9 @@
+/**
+ * Settings panel that manages Google-verified crawler IP CIDR ranges, saved in localStorage.
+ * Seeds 11 IPv4 and 6 IPv6 Google ranges when the `google_verified_ips` key is empty.
+ * Save writes localStorage only and makes no Tauri call; non-IPv4 input is accepted only if it contains "::".
+ */
+
 // @ts-nocheck
 "use client";
 

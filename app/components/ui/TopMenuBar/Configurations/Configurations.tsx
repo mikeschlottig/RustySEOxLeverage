@@ -1,3 +1,8 @@
+/**
+ * Connector Settings modal body with tabs for PageSpeed, Google Analytics, Search Console, MS Clarity and AI.
+ * Each tab renders its own config panel; this file makes no Tauri calls. Default export Configurations.
+ */
+
 "use client";
 
 import PageSpeedInsigthsApi from "@/app/components/PageSpeedInsigthsApi";

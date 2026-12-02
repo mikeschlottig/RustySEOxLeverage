@@ -1,3 +1,9 @@
+/**
+ * Server-logs summary widget: entry count, batch info and a pie chart by filetype, content, status or crawler.
+ * Data comes from `useCurrentLogs` and `useLogAnalysis`; the Content tab uses hard-coded sample counts when `currentLogs` is undefined.
+ * Opens a Google detail dialog containing `WidgetTable` from app/serverlogs/_components/WidgetTables/WidgetCrawlersTable.tsx.
+ */
+
 // @ts-nocheck
 import { useState } from "react";
 import { FileText, Server, Bot, BarChart3, PenBox } from "lucide-react";

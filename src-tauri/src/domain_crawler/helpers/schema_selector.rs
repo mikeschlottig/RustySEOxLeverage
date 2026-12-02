@@ -1,3 +1,5 @@
+//! Returns the first parseable `application/ld+json` script block of an HTML page, re-serialized as a string.
+//! Input: HTML string; output: `Option<String>`, None if no block parses as JSON. Reads only each script's first text node.
 use scraper::{Html, Selector};
 use serde_json::Value;
 

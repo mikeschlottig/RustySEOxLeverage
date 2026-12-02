@@ -1,3 +1,11 @@
+/**
+ * Bottom outlinks detail table: each data[1] row is a page; From = data[0].url, To = the row's url.
+ * Anchor text and status are looked up in each row's inoutlinks_status_codes.internal for data[0].url.
+ * Props: data (array of page objects) and height (px). Default export: React.memo(OuterLinksSubTable).
+ * Export button writes a CSV via Tauri save and writeTextFile. Adds column-resize handles by DOM manipulation.
+ * Throws if data has a single entry, because data[1] is then undefined.
+ */
+
 // @ts-nocheck
 // BOTTOM OUTLINKS TABLE
 import React, { useEffect, useRef, useCallback } from "react";

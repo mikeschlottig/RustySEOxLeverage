@@ -1,3 +1,10 @@
+/**
+ * Details panel: Name/Value table of one selected page's SEO fields (title, description, H1, links, images).
+ * Props: data (array of page objects; an empty array shows a placeholder) and height (px).
+ * On scroll, copies the body column widths onto the .table-header th elements found with document.querySelector.
+ * Renders text_ratio[0].text_ratio.toFixed(1) without a guard, so a page without that value throws during render.
+ */
+
 // @ts-nocheck
 import React, { useEffect, useRef } from "react";
 

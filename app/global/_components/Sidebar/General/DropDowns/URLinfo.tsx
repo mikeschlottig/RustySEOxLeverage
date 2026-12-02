@@ -1,3 +1,10 @@
+/**
+ * Sidebar section that counts URL-shape issues in the crawl and publishes the rows to the store.
+ * Reads crawlData from useGlobalCrawlStore; writes the computed rows with setUrlData in a useEffect.
+ * Counts non-ASCII, underscores, uppercase, multiple slashes, repeated path segments, spaces,
+ * search or query parameters, and URLs longer than 115 characters. Default export: memo(URLinfo).
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import React, { useMemo, useEffect, memo, useState } from "react";

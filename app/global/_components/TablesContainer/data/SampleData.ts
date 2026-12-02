@@ -1,3 +1,8 @@
+/**
+ * Static sample dataset: one SEO crawl record for algarvewonders.com, typed as Data[].
+ * Exports the single constant `data`; the store import and most type imports are unused.
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import type { Column, Data, CellData, TabData } from "../types/table";

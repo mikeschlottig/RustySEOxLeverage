@@ -1,3 +1,5 @@
+//! Serde structs mirroring the PageSpeed Insights (Lighthouse) JSON response: scores, audits, environment.
+//! Pure data types with `#[serde(rename)]` mappings; no I/O.
 use rusqlite::types::Value;
 use serde::{Deserialize, Serialize};
 

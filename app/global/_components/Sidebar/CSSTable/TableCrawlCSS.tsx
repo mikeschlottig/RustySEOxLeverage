@@ -1,3 +1,10 @@
+/**
+ * Virtualized, searchable, resizable table of crawled CSS rows (ID and URL columns) with Excel export.
+ * Tauri invoke: create_css_excel returns the file bytes; the Tauri dialog `save` picks a path and plugin-fs `writeFile` writes it.
+ * Reads and writes `@/store/GlobalCrawlDataStore` (isGeneratingExcel, setIsGeneratingExcel, setIssuesView, setSelectedTableURL).
+ * Search input is debounced 300 ms. Exports default `TableCrawlCSS`. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import React, {
   useState,

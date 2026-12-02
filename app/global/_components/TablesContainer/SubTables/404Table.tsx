@@ -1,3 +1,10 @@
+/**
+ * Table404: virtualized crawl-row table of URL, title, H1, H2, status, word count, mobile and meta robots.
+ * Props: rows, rowHeight (default 41), overscan (default 10). Column widths and labels come from ../components/tableLayout.
+ * Cell clicks only console.log the clicked content and indexes; no store reads or writes.
+ * Search input is debounced 300 ms.
+ */
+
 // @ts-nocheck
 import React, {
   useState,

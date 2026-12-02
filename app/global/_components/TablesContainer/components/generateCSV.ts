@@ -1,3 +1,9 @@
+/**
+ * Builds the 23-column SEO CSV from crawl rows and saves it through a Tauri save dialog.
+ * exportSEODataCSV(data) shows an error dialog for empty input, else writes the file with plugin-fs.
+ * Values are read by nested path with null-safe lookups; text fields are quoted with inner quotes doubled.
+ */
+
 // @ts-nocheck
 import { message, save } from "@tauri-apps/plugin-dialog";
 import { writeTextFile } from "@tauri-apps/plugin-fs";

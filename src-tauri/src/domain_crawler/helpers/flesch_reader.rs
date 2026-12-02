@@ -1,3 +1,5 @@
+//! Computes a Flesch Reading Ease score and label from the text of `<p>` elements via `get_flesch_score`.
+//! Input: HTML `&str`. Output: `Result<(f64, String), String>`, Err when no paragraph text. Pure, no I/O.
 use scraper::{Html, Selector};
 
 pub fn get_flesch_score(body: &str) -> Result<(f64, String), String> {

@@ -1,3 +1,9 @@
+/**
+ * Zustand store for server-log upload state: storing flag, DB-loaded logs and uploaded File objects.
+ * Exports `useServerLogsStore`; setUploadedLogFiles appends one file per call and reset clears all three fields. In memory only.
+ * `setStoringLogs` is typed to accept a `LogEntry[]` although the flag is a boolean.
+ */
+
 // @ts-nocheck
 import { create } from "zustand";
 

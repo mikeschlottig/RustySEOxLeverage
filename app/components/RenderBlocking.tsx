@@ -1,3 +1,9 @@
+/**
+ * Metric card counting Lighthouse render-blocking-resources items (0 Good, 1 to 3 Average, more Poor).
+ * Default export RenderBlocking, a React.FC taking { stat, loading, url }; url is declared but not used.
+ * Shows the audit displayValue as footer text, or "..." when absent.
+ */
+
 "use client";
 import React from "react";
 import { useDisclosure } from "@mantine/hooks";

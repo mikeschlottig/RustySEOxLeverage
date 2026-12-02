@@ -1,3 +1,9 @@
+/**
+ * Form that saves a Microsoft Clarity endpoint and token via the Tauri command set_microsoft_clarity_command.
+ * Side effects: Tauri invoke, sonner toast, and console.log of the endpoint and token.
+ * Default export MSClarity; prop close is called after a successful save.
+ */
+
 // @ts-nocheck
 "use client";
 import { invoke } from "@tauri-apps/api/core";

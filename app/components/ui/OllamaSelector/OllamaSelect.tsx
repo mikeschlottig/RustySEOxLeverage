@@ -1,3 +1,9 @@
+/**
+ * Ollama model picker: on connect calls Tauri ai_model_selected and write_model_to_disk.
+ * Saves the choice to localStorage (model, and AI-provider set to ollama); shows Ollama install steps.
+ * Default export OllamaSelect; prop closeOllama is called when Connect is clicked.
+ */
+
 // @ts-nocheck
 import { Select } from "@mantine/core";
 import { invoke } from "@tauri-apps/api/core";

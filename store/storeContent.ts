@@ -1,3 +1,8 @@
+/**
+ * Zustand store for on-page content metrics: reading time, word count, reading level, text ratio, video.
+ * Exports default `useContentStore` with one setter per field. In memory only; every field starts as null.
+ */
+
 import create from "zustand";
 
 // Define TypeScript interface for the state

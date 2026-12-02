@@ -1,3 +1,9 @@
+/**
+ * Metric card for the Lighthouse performance category score (0 to 100), with a Poor/Average/Good label.
+ * Default export PerformanceEl({ stat, loading, url }); stat is the PageSpeed response read at lighthouseResult.categories.
+ * Clicking the "PageSpeed Insights" link opens the pagespeed.web.dev report for url via openBrowserWindow.
+ */
+
 "use client";
 import React from "react";
 

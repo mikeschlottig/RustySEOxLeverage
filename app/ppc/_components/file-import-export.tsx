@@ -1,3 +1,10 @@
+/**
+ * Export and import controls for PPC ads in JSON or CSV, using Tauri dialogs when available.
+ * Export writes ads-export-<timestamp>.json or .csv; import reads a .json or .csv file into onImport.
+ * Inside Tauri (window.__TAURI__) it uses plugin-dialog and plugin-fs; otherwise a blob download and FileReader.
+ * Defines its own adsToJson, adsToCsv and csvToAds rather than importing app/ppc/_components/utils/file-utils.ts.
+ */
+
 // @ts-nocheck
 "use client";
 

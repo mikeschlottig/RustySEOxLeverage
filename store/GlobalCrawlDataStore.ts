@@ -1,3 +1,9 @@
+/**
+ * Global zustand store for deep-crawl state: crawled pages, loading and progress counters, setter actions.
+ * Exports default `useGlobalCrawlStore` plus selector hooks (useCrawlData, useCrawlLoading, useStreamingProgress, useCrawlSummary) and action hooks. In memory only.
+ * `addDomainCrawlResult` and `updateStreamingData` skip pages whose `url` is already in the list.
+ */
+
 // @ts-nocheck
 import { create } from "zustand";
 import { shallow } from "zustand/shallow";

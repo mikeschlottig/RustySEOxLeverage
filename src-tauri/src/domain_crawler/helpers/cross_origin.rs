@@ -1,3 +1,7 @@
+//! Audits an HTML page for cross-origin and security issues via `analyze_cross_origin_security`.
+//! Flags target=_blank anchors without noopener, iframes without sandbox, http resources on https pages,
+//! resources without crossorigin, and inline scripts with risky calls. Builds a full
+//! `CrossOriginSecurityReport` but returns only its `SecuritySummary` counts. Pure, no I/O.
 use scraper::{Html, Selector};
 use std::collections::HashSet;
 use tauri::Url;

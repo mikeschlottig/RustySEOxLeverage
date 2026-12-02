@@ -1,3 +1,9 @@
+/**
+ * Pending and Completed tabs listing tasks from localStorage, with mark-complete and delete actions.
+ * Reads and writes localStorage key tasks; listens to the storage and tasksUpdated window events.
+ * Default export TodoItems; props url and strategy.
+ */
+
 // @ts-nocheck
 import React, { useEffect, useState } from "react";
 import { Tabs } from "@mantine/core";

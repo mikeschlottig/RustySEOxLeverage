@@ -1,3 +1,4 @@
+//! Module index for the domain-crawler backend: declares its ten submodules; contains no logic.
 pub mod database;
 pub mod db_deep;
 pub mod domain_commands;

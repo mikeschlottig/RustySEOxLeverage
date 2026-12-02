@@ -1,3 +1,8 @@
+/**
+ * Fixed top toolbar for the server-logs page: renders the MenuDrawer and the UploadButton.
+ * Takes a `handleDomainCrawl` prop that is typed but never used; holds no state and makes no Tauri calls.
+ */
+
 // @ts-nocheck
 "use client";
 import MenuDrawer from "@/app/components/ui/MenuDrawer";

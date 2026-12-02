@@ -1,3 +1,6 @@
+//! Extracts stylesheet URLs and inline `<style>` text from an HTML string via `extract_css`.
+//! Input: HTML body and base `Url`. Output: `CSS { external, inline }`. Relative hrefs are joined
+//! to the base URL with unwrap(). Pure, no I/O.
 use scraper::{Html, Selector};
 use serde::{Deserialize, Serialize};
 use url::Url;

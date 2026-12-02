@@ -1,3 +1,10 @@
+/**
+ * Response headers panel: lists the [name, value] pairs of the first row's `headers` array.
+ * Props: data (array of { headers: [string, string][] }) and height (px, used for the placeholder).
+ * Shows "No URL selected" when data[0].headers is missing. Default export: React.memo(ResponseHeaders).
+ * Pure presentation; no store, network or storage access.
+ */
+
 import React from "react";
 
 interface ResponseHeadersProps {

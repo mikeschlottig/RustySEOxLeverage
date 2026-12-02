@@ -1,3 +1,6 @@
+//! Counts words inside `p`, `h1`-`h6`, `li` and `blockquote` elements of an HTML page.
+//! Input: HTML string; output: `usize` total. Whitespace-split tokens with leading and trailing non-alphanumerics trimmed. Pure.
+//! Nested matches are counted twice (for example a `p` inside an `li`).
 use scraper::{Html, Selector};
 
 pub fn get_word_count(body: &str) -> usize {

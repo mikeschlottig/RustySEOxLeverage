@@ -1,3 +1,9 @@
+/**
+ * Floating SEO Resources panel: searchable, tag-filterable list of the static seo-resources entries.
+ * Props: hideSeoToolkit closes the panel; showSeoToolkit is accepted but never used.
+ * No invokes or storage access; resource links open in a new tab.
+ */
+
 // @ts-nocheck
 "use client";
 

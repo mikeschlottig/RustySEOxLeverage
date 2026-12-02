@@ -1,3 +1,10 @@
+/**
+ * Stat cards summarising tracked keywords: totals, CTR, average position and top keyword per metric.
+ * Reads `keywords` from the `@/store/KWTrackingStore` store; makes no Tauri calls and has no side effects.
+ * The change indicator (`differential`) on each card is a hardcoded constant, not computed from the data.
+ * Exports `StatsWidgets`. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import { StatCard } from "@/app/components/ui/KwTracking/Widgets/StatCardsKeywordsWidgets";
 import {

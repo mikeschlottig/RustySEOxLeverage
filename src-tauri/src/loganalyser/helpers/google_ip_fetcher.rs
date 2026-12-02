@@ -1,3 +1,6 @@
+//! Downloads Google's Googlebot IP-range JSON and returns one CIDR string per prefix, IPv4 preferred.
+//! Network: GET to developers.google.com googlebot.json with a new `reqwest::Client` and no explicit timeout; deserialises `GoogleIpRanges`.
+//! Output: `Result<Vec<String>, String>`; a prefix with neither field set is dropped.
 use reqwest::Client;
 use serde::{Deserialize, Serialize};
 

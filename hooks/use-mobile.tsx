@@ -1,3 +1,8 @@
+/**
+ * React hook that reports whether the viewport is narrower than 768 px, updating when the media query changes.
+ * Exports `useIsMobile()`; returns false until the first effect runs.
+ */
+
 import * as React from "react"
 
 const MOBILE_BREAKPOINT = 768

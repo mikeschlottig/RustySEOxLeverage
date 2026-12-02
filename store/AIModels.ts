@@ -1,3 +1,8 @@
+/**
+ * Persisted zustand store for the selected AI model name, saved to localStorage under `model-storage`.
+ * Exports default `useModelStore` with `selectedModel` and `setSelectedModel`, which also writes a plain `selectedModel` localStorage key.
+ */
+
 import create from "zustand";
 import { persist } from "zustand/middleware";
 

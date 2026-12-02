@@ -1,3 +1,9 @@
+/**
+ * Content-planner board: a draggable grid of ContentCard items with an "Add Topic" button.
+ * Exports ContentPlanner(). Items and handlers come from useContentItems; the maxHeight state it computes
+ * from each item's DOM offsetHeight is never rendered.
+ */
+
 import { useContentItems } from "@/app/Hooks/useContentItems";
 import { DragDropContext, Droppable, Draggable } from "react-beautiful-dnd";
 import { Button } from "@/components/ui/button";

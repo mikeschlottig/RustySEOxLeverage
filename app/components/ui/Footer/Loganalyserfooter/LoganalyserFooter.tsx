@@ -1,3 +1,9 @@
+/**
+ * Footer project picker for the server-log analyser: loads projects and stores the selected one.
+ * Invokes get_all_projects_command on mount and whenever the popover opens.
+ * Saves the chosen project label to localStorage key selectedProject and to the logFilterStore.
+ */
+
 // @ts-nocheck
 "use client";
 

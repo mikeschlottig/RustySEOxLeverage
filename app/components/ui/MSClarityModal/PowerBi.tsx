@@ -1,3 +1,9 @@
+/**
+ * Form that stores a Power BI report URL in localStorage and reloads the app so it can be embedded.
+ * Reads and writes localStorage key powerBiUrl; Save calls close() and window.location.reload() after 800 ms.
+ * Default export PowerBiEmbed; prop close; Clear removes the stored URL.
+ */
+
 // @ts-nocheck
 "use client";
 import React, { useState, useEffect } from "react";

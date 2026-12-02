@@ -1,3 +1,6 @@
+//! Fetches sitemap.xml, sitemap_index.xml and custom_sitemap.xml under a base URL; returns the 200 bodies.
+//! Network: sequential GETs via `reqwest::get` with no explicit timeout or retry; logs each check with `println!`.
+//! Non-200 paths are skipped; a transport error on any path aborts the whole call with `Err(String)`.
 use reqwest::StatusCode;
 use std::error::Error;
 use url::Url;

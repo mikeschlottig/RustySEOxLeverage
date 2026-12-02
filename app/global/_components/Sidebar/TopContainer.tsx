@@ -1,3 +1,9 @@
+/**
+ * Sidebar tab switcher for the General, Issues and Status panels.
+ * Reads showSidebar from useVisibilityStore and hides the whole container when it is false.
+ * The Tab for the gsc panel (RankingInfo) and the struct and crawls tabs are commented out in the JSX.
+ */
+
 // @ts-nocheck
 import { Tabs } from "@mantine/core";
 

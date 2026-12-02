@@ -1,3 +1,9 @@
+/**
+ * Returns crawl items whose first title (`item.title[0].title`) duplicates another item's title.
+ * Titles are trimmed and lowercased before grouping; empty titles are skipped.
+ * Pure function over its argument; default export findDuplicateTitles(arr). No side effects.
+ */
+
 // @ts-nocheck
 const findDuplicateTitles = (arr) => {
   const titleMap = new Map(); // Map to track titles and their occurrences

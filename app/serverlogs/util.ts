@@ -1,3 +1,8 @@
+/**
+ * Detects the host operating system (Windows, Android, iOS, macOS, Linux) from navigator.userAgent.
+ * Exports `getOS()`, which returns a display name or "Unknown"; reads `window.MSStream` in the iOS check.
+ */
+
 // @ts-nocheck
 
 export function getOS() {

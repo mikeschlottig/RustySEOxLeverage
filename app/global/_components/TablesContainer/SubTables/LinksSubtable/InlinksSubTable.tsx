@@ -1,3 +1,11 @@
+/**
+ * Inlinks sub-table: data[0]'s internal links with anchor, relative and absolute link, rel, target and status.
+ * Props: data (array of page objects with inoutlinks_status_codes.internal) and height (px).
+ * Export button writes data[0]'s internal links to CSV via Tauri save and writeTextFile.
+ * Adds column-resize handles by DOM manipulation. Reads localStorage "dark-mode" on mount (logged only).
+ * Default export: React.memo(InlinksSubTable).
+ */
+
 // @ts-nocheck
 import React, { useEffect, useRef, useCallback } from "react";
 import { message, save } from "@tauri-apps/plugin-dialog";

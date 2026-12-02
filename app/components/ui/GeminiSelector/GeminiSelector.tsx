@@ -1,3 +1,9 @@
+/**
+ * Modal form that saves a Gemini API key and selects the gemini model through Tauri commands.
+ * Invokes ai_model_selected with model gemini, then set_gemini_api_key with key, apiType and geminiModel.
+ * Calls the closeGemini prop after either outcome; the model list holds only gemini-1.5-flash.
+ */
+
 import { invoke } from "@tauri-apps/api/core";
 import React, { useState } from "react";
 import { toast } from "sonner";

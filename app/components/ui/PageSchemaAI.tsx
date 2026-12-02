@@ -1,3 +1,9 @@
+/**
+ * Side-by-side view of the page's current JSON-LD and the AI-improved version, with copy buttons.
+ * Splits the AI reply on "Improvements:" and shows that feedback list in a tooltip.
+ * Copies via navigator.clipboard with a sonner toast; default export PageSchemaAI; props schema and AIschema.
+ */
+
 import CodeBlock from "../CodeBlock";
 import CodeBlockSchemaAI from "../CodeBlockSchemaAI";
 import { FiCopy } from "react-icons/fi";

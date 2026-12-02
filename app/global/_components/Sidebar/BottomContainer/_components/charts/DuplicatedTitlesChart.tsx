@@ -1,3 +1,9 @@
+/**
+ * Pie chart of the count in issuesData for duplicated page titles, against all crawled pages.
+ * Reads crawlData, javascript, css and issuesData from `@/store/GlobalCrawlDataStore`; the javascript and css values are computed but not rendered.
+ * Exports default `DuplicatedTitlesChart`. No Tauri calls. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 "use client";
 import * as React from "react";

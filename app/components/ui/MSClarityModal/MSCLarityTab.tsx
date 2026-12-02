@@ -1,3 +1,10 @@
+/**
+ * Microsoft Clarity dashboard: fetches analytics via Tauri and renders behaviour, traffic and page tables.
+ * Refresh Data invokes get_microsoft_clarity_data_command and keeps result[0] in component state.
+ * Metrics are matched by metricName (Traffic, Browser, Device, Country, PageTitle and others); no auto-refresh.
+ * Reads information[0] directly for several metrics, so an empty information array throws.
+ */
+
 // @ts-nocheck
 import { invoke } from "@tauri-apps/api/core";
 import {

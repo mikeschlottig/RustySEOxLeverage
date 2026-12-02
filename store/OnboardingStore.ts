@@ -1,3 +1,8 @@
+/**
+ * Zustand store for the onboarding-completed flag, mirrored to localStorage key `onboarding`.
+ * Exports `useOnboardingStore` with `completed`, `toggle` and `setCompleted`; the initial value is read from localStorage.
+ */
+
 // stores/onboarding.store.ts
 import { create } from "zustand";
 

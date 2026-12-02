@@ -1,3 +1,9 @@
+/**
+ * Project roadmap board: overall progress bar plus one TaskSection per entry in the Sections data.
+ * Default export TodoBoard(); totals are derived from sections. Dates are fixed text (Nov 12 to Dec 12).
+ * DAYS_LEFT is a hard-coded constant (2), not computed from the dates.
+ */
+
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { TaskSection } from "./task-section";

@@ -1,3 +1,5 @@
+//! Groups the trimmed text of `<h1>` to `<h6>` elements by tag name via `headings_selector`.
+//! Input: HTML `&str`. Output: `HashMap<String, Vec<String>>`. Pure, no I/O.
 use scraper::{Html, Selector};
 use std::collections::HashMap;
 

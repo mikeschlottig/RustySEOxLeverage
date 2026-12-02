@@ -1,3 +1,6 @@
+//! Interactive Google Search Console OAuth 2.0 flow (PKCE, out-of-band), then one searchAnalytics call.
+//! Reads the authorization code from stdin; not a Tauri command. The site and page URLs are placeholders (`YOUR_SITE_URL`, `YOUR_PAGE_URL`).
+//! Network: accounts.google.com and searchconsole.googleapis.com; the OAuth client ID and secret are literals in source; the response rows are parsed but not printed.
 use oauth2::{
     basic::BasicClient, reqwest::async_http_client, AuthUrl, AuthorizationCode, ClientId,
     ClientSecret, CsrfToken, PkceCodeChallenge, PkceCodeVerifier, RedirectUrl, TokenResponse,

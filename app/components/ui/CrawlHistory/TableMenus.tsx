@@ -1,3 +1,9 @@
+/**
+ * Right-click context menu for a crawl-table URL: copy, open in browser, re-crawl and search-engine lookups.
+ * Default export TableMenus({ children, data, crawl }); data.url is the target and crawl(url) is called for Re-crawl.
+ * Search links put the raw url into the query string without encoding. Backlinks and Validation items have no handlers.
+ */
+
 import openBrowserWindow from "@/app/Hooks/OpenBrowserWindow";
 import {
   ContextMenu,

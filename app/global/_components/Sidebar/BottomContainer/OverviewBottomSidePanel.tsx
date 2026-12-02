@@ -1,3 +1,9 @@
+/**
+ * Overview tab body: shows the chart for the selected issue, or the general overview chart.
+ * Reads `issuesView` and `genericChart` from `@/store/GlobalCrawlDataStore` and picks one per-issue chart component.
+ * Exports default `OverviewBottomSidePanel`. genericChart === "general" selects OverviewChart instead.
+ */
+
 import React from "react";
 import OverviewChart from "./_components/charts/OverviewChart";
 

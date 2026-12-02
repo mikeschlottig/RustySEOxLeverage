@@ -1,3 +1,6 @@
+//! Config-dir helpers: per-install UUID, chosen AI model and Search Console credentials.
+//! Tauri commands: `ai_model_selected`, `check_ai_model`, `get_search_console_credentials`; `uuid_creation_check` and `ai_model_read` are plain helpers.
+//! Filesystem and credential errors are handled with `unwrap` or `expect`, so they panic.
 use crate::crawler::libs::read_credentials_file;
 use crate::crawler::libs::InstalledInfo;
 use directories::ProjectDirs;

@@ -1,3 +1,9 @@
+/**
+ * Pie chart of page images split into with-alt-text and no-alt-text counts, with a footer summary.
+ * Props images (array with alt_text and link fields) and url; url is not rendered.
+ * Named and default export ImagesChart.
+ */
+
 "use client";
 
 import Link from "next/link";

@@ -1,3 +1,9 @@
+/**
+ * Static preview renderers for ads: search, YouTube, mobile and compact thumbnail layouts.
+ * SearchPreview, YoutubePreview and MobilePreview take an Ad plus display strings; AdThumbnail takes an Ad.
+ * Search shows up to 4 sitelinks and mobile up to 2, skipping empty title or URL. Sitelink links are href="#".
+ */
+
 // @ts-nocheck
 "use client";
 

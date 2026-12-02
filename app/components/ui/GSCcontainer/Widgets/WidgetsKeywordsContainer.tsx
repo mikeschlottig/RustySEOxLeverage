@@ -1,3 +1,9 @@
+/**
+ * Eight summary stat cards (impressions, clicks, CTR, average position, top keywords) for GSC data.
+ * Totals come from keywordsSummary rows (current_impressions, current_clicks, current_position, query).
+ * The change percentages on the cards are hard-coded constants (12.5, -2.3, 0.8, 0.3, 0.3), not deltas.
+ */
+
 // @ts-nocheck
 import {
   Eye,

@@ -1,3 +1,9 @@
+/**
+ * First-run onboarding modal with seven feature steps, shown until localStorage "onboarding" is "true".
+ * Default export Onboarding({ onComplete }); finishing calls onComplete, sets localStorage "onboarding", and fires canvas-confetti.
+ * Each step's imageSrc names an image file: icon.png, shallow.png, deep.png, log.png, integrations.png, tracking.png, more.png.
+ */
+
 // @ts-nocheck
 "use client";
 

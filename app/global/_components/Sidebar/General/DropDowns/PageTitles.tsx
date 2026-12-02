@@ -1,3 +1,10 @@
+/**
+ * General-sidebar Page Titles section: counts titles over 60 characters, missing titles, and titles under 30.
+ * Reads the whole `@/store/GlobalCrawlDataStore` state and uses the first title entry of each crawlData item; debounced 300 ms.
+ * Its effect depends on the whole store object, not only crawlData. Exports default memoized `PageTitles` component.
+ * `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import React, { useMemo, useEffect, useRef, useState } from "react";
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";

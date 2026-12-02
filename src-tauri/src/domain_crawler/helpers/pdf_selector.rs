@@ -1,3 +1,5 @@
+//! Collects the absolute URLs of `<a href$=".pdf">` links on an HTML page into `PdfLinks`.
+//! Input: HTML and base `Url`; output: `Option<PdfLinks>`, None when no PDF links are found. Relative hrefs resolve via `Url::join`.
 use scraper::{Html, Selector};
 use serde::{Deserialize, Serialize};
 use url::Url;

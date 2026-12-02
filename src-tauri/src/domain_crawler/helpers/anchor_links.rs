@@ -1,3 +1,5 @@
+//! Splits a page's `<a href>` links into internal and external sets, with anchor text, rel, title and target.
+//! `extract_internal_external_links(html, base_url)` resolves hrefs against base_url; internal means same domain. Pure, no I/O.
 use scraper::{Html, Selector};
 use serde::{Deserialize, Serialize};
 use url::Url;

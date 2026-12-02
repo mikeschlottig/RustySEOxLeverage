@@ -1,3 +1,8 @@
+/**
+ * Export button for the Images table; calls the injected `download` prop on click.
+ * Static label "Export"; takes no store access.
+ */
+
 const DownloadButton = ({ download }: any) => {
   return (
     <div className="flex justify-center items-center w-fit h-full">

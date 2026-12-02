@@ -1,3 +1,9 @@
+/**
+ * Sitemap viewer: listens for `sitemaps` events and shows the first entry of the payload's `Ok` array.
+ * Reads `crawlData` and `setSitemaps` from `@/store/GlobalCrawlDataStore`; the listener re-registers on each crawlData change.
+ * Exports default `SitemapDomain`. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import { listen } from "@tauri-apps/api/event";

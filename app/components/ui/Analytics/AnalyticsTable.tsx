@@ -1,3 +1,9 @@
+/**
+ * Google Analytics table with dimension selector, date range, URL search, column sort and 100-row pagination.
+ * Default export AnalyticsTable(). Calls invoke("get_google_analytics_command", { searchType, dateRanges }) on mount and on date or dimension change.
+ * Search and sort run client-side over the response rows; a response error is shown with a toast.
+ */
+
 // @ts-nocheck
 "use client";
 

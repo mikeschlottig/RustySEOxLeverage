@@ -1,3 +1,8 @@
+/**
+ * Word-count metric card with a hover-info popover, showing the words prop as "N words".
+ * Default export WordCountEl({ words }). The "View PageSpeed Insights" line is static text with no handler.
+ */
+
 "use client";
 import React from "react";
 

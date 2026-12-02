@@ -1,3 +1,8 @@
+/**
+ * Placeholder area chart with hard-coded January to June sample values; the url prop only labels it.
+ * Fetches no data. Named and default export ThirdPartyScriptChart.
+ */
+
 "use client";
 
 import { TrendingUp } from "lucide-react";

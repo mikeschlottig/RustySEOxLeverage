@@ -1,3 +1,9 @@
+/**
+ * Topic-modeling page: searchable, sortable tables of a domain crawl's URLs and files, and a Task Manager tab.
+ * Reads the crawl result from sessionStorage `GlobalCrawldata` whenever the crawl store changes; makes no Tauri calls.
+ * The search box filters visited URLs only; the All Files table is not filtered. Improvements, Crawl History and Analytics tabs have no panels.
+ */
+
 // @ts-nocheck
 "use client";
 import React, { useEffect, useState } from "react";

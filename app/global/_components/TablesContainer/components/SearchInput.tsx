@@ -1,3 +1,8 @@
+/**
+ * Controlled text box used as the table search field; reports every keystroke to its parent.
+ * Props: value (string) and onChange(value). No debounce here; filtering happens in the caller.
+ */
+
 import type React from "react";
 
 interface SearchInputProps {

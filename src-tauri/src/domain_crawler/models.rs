@@ -1,3 +1,6 @@
+//! Data model for one domain-crawl page result: `DomainCrawlResults`, `Extractor` flags and a `Default`.
+//! Pure types with no I/O; fields hold the outputs of the helper extractors (titles, links, robots, schema, PageSpeed results).
+//! Default sets `status_code` to 0 for failed URLs and `inoutlinks_status_codes.base_url` to the placeholder `https://www.site.com`.
 use std::collections::HashMap;
 
 use reqwest::StatusCode;

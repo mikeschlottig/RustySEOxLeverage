@@ -1,3 +1,5 @@
+//! Scores indexability from meta robots/googlebot tags, then canonical links: `extract_indexability`.
+//! Returns `Indexability { indexability: f32, indexability_reason }`: 1.0 index, 0.8 partial, 0.0 noindex, 0.5 default. Pure.
 use scraper::{Html, Selector};
 use serde::{Deserialize, Serialize};
 

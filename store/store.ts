@@ -1,3 +1,8 @@
+/**
+ * Zustand store for the Ollama availability flag, exported as `useOllamaStore`; in memory only.
+ * The interface declares `increase`, which the store never defines; the setter that marks Ollama running is `ollamaIsRunning`.
+ */
+
 // @ts-nocheck
 import create from "zustand";
 

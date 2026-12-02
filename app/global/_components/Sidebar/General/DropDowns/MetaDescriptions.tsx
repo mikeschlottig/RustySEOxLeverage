@@ -1,3 +1,9 @@
+/**
+ * General-sidebar Meta Description section: counts of empty, duplicate, long and short descriptions.
+ * Reads crawlData from `@/store/GlobalCrawlDataStore`; the calculation is debounced 300 ms and kept in local state.
+ * Writes nothing to the store. Exports default memoized `MetaDescription` component. `@ts-nocheck` disables type checking.
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import React, { useMemo, memo, useEffect, useRef, useState } from "react";

@@ -1,3 +1,9 @@
+/**
+ * Table of Lighthouse long tasks for a crawled page: duration, URL, count and total time.
+ * Reads pageSpeed.lighthouseResult.audits['long-tasks'].details.items; no items means an empty table.
+ * Visibility comes from the Panes store (Visible.longTasks); an item without duration throws on render.
+ */
+
 import useStore from "@/store/Panes";
 import { BsHddNetwork } from "react-icons/bs";
 

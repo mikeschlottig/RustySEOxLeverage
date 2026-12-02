@@ -1,3 +1,6 @@
+//! Extracts same-domain `<a href>` links from an HTML page into normalized `Url` values.
+//! Input: page HTML and its base `Url`; output: `Vec<Url>`. Pure parsing, no network or disk I/O.
+//! Domain match is a suffix test (`ends_with`) on the host; trailing slashes are trimmed and fragments removed.
 use scraper::{Html, Selector};
 use url::Url;
 

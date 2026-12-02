@@ -1,3 +1,9 @@
+/**
+ * Pure helpers that convert PPC ads to and from JSON or CSV strings, plus a browser download helper.
+ * Exports adsToJson, jsonToAds, adsToCsv, csvToAds (header must name id, name and headlines) and downloadFile.
+ * downloadFile builds a Blob URL, clicks a temporary anchor and revokes the URL; no Tauri APIs are used.
+ */
+
 // @ts-nocheck
 import type { Ad, Sitelink } from "@/types/ad";
 

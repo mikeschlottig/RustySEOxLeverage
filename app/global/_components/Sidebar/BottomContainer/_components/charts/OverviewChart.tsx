@@ -1,3 +1,10 @@
+/**
+ * General overview pie chart for the latest crawl: HTML, inline/external JS and inline/external CSS counts.
+ * Listens for `progress_update` Tauri events (debounced 300 ms) and writes streamed page counts to the store.
+ * Reads sessionStorage keys `crawlNumber` and `CrawledLinks`. Missing counts default to 100 in the chart data.
+ * Exports default `OverviewChart`. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 "use client";
 import * as React from "react";

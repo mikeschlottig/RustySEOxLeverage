@@ -1,3 +1,9 @@
+/**
+ * Tracking dashboard for saved keywords: loads them, merges GSC summaries, and handles add or delete.
+ * Invokes fetch_tracked_keywords_command, the summary fetch, match_tracked_with_gsc_command, delete_keyword_command.
+ * Listens for keyword-tracked events and re-matches on add or delete; writes keywordsLength to sessionStorage.
+ */
+
 // @ts-nocheck
 "use client";
 

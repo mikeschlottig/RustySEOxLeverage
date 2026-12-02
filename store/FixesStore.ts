@@ -1,3 +1,8 @@
+/**
+ * Zustand store for the selected SEO fix and the missing meta-description and page-title flags.
+ * Exports `useFixesStore`; setMissingMetaDescription and setMissingPagetitle each set both flags to the same value. In memory only.
+ */
+
 import create from "zustand";
 
 interface FixesStore {

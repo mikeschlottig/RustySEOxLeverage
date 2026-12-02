@@ -1,3 +1,9 @@
+/**
+ * Radial chart of the text-to-HTML ratio from htmlToTextRatio, with an advice footer.
+ * Footer says the text ratio is small below 25% and good above it; the ratio is read from index [0][0].
+ * Named and default export HtmlToTextChart; prop htmlToTextRatio (any).
+ */
+
 // @ts-nocheck
 "use client";
 import { Label, PolarRadiusAxis, RadialBar, RadialBarChart } from "recharts";

@@ -1,3 +1,8 @@
+/**
+ * Table row for the GSC keyword table: renders the visible cells and no actions column.
+ * Uses row and index; removeKeyword and keywordIds are unused because the menu cell is commented out.
+ */
+
 import React from "react";
 import { Row } from "@tanstack/react-table";
 import { flexRender } from "@tanstack/react-table";

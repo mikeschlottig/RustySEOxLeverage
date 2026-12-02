@@ -1,3 +1,9 @@
+/**
+ * Preformatted view of robots.txt content, read from the Ok field of the robots prop.
+ * Shows a "No page crawled" message only when robots.length is 0.
+ * Default export RobotsTable; prop robots (any).
+ */
+
 import React from "react";
 import openBrowserWindow from "@/app/Hooks/OpenBrowserWindow";
 import CodeBlock from "../CodeBlock";

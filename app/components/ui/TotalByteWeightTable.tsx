@@ -1,3 +1,9 @@
+/**
+ * Table of third-party resources from a PageSpeed "total-byte-weight" audit, showing size in KiB and URL.
+ * Input: `pageSpeed` prop; reads `lighthouseResult.audits["total-byte-weight"].details.items`.
+ * Reads `Visible.tbw` from the `@/store/Panes` store to show or hide the section. Exports default `TotalByteWeight`.
+ */
+
 import useStore from "@/store/Panes";
 import { GiWeight } from "react-icons/gi";
 

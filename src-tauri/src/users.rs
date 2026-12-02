@@ -1,3 +1,5 @@
+//! Registers this install's `rustyid` (from settings) with `https://server.rustyseo.com/users` by HTTP POST.
+//! Network: one POST with no explicit timeout or retry; reads settings from disk; a non-2xx response returns Err with status and body.
 use reqwest;
 use serde_json::json;
 use uuid::Uuid;

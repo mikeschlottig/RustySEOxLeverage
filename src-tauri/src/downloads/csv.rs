@@ -1,3 +1,6 @@
+//! Exports on-page SEO and PageSpeed results from `crawl_results.db` to CSV files in the app data directory.
+//! Tauri commands: `generate_seo_csv` (writes `onpage_seo_output.csv`) and `generate_csv_command` (writes `Performance.csv`).
+//! Side effects: creates the DB and its `technical_data` and `results` tables if missing, writes the CSV, and returns the CSV text.
 use csv::Writer;
 use directories::ProjectDirs;
 use rusqlite::{Connection, Result as SqlResult};

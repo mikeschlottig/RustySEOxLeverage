@@ -1,3 +1,9 @@
+/**
+ * On-page SEO checklist with Technical and On-Page tabs, fed by a crawled page's head fields.
+ * Copies crawl fields into the onPageSeo store; invokes generated_page_title and generated_page_description.
+ * Without pageSpeed it shows a placeholder; the Technical tab renders PerformanceImprovements.
+ */
+
 // @ts-nocheck
 "use client";
 import React, { useEffect, useState } from "react";

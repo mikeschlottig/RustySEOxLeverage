@@ -1,3 +1,11 @@
+/**
+ * Core Web Vitals table: virtualized PageSpeed rows (mobile and desktop scores, LCP, CLS, FCP, TBT, DOM size).
+ * Props: rows (crawl rows with psi_results), tabName, rowHeight (default 25), overscan (default 18).
+ * Clicking the URL cell (column 1) writes the matching rows to selectedTableURL in useGlobalCrawlStore.
+ * Export: rows present -> exportPSIDataCSV; empty rows -> invoke("create_excel_main_table"), then Tauri save and writeFile.
+ * Search input is debounced 300 ms; columns can be resized, hidden and re-aligned.
+ */
+
 // @ts-nocheck
 "use client";
 

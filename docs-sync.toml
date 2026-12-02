@@ -1,0 +1,4 @@
+# Module-header standard (docs/ARD-001-module-headers-are-the-docs.md). Read by scripts/docs_sync.py.
+standard = "docs/ARD-001-module-headers-are-the-docs.md"
+# components/ui: shadcn/ui components generated from its registry (components.json), kept as generated.
+exclude = ["components/ui/"]

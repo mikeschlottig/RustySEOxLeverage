@@ -1,3 +1,9 @@
+/**
+ * Metric card for server response time: server-response-time score as a percent, plus its value in ms.
+ * Default export ServerResponseTime({ stat, loading, url }); stat is the PageSpeed response read at lighthouseResult.audits.
+ * Clicking the "Response time" label opens the pagespeed.web.dev report for url via openBrowserWindow.
+ */
+
 "use client";
 import React from "react";
 

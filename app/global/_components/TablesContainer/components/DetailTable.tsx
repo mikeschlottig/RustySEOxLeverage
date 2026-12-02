@@ -1,3 +1,9 @@
+/**
+ * Three-tab detail panel (Details, History, Related) for one CellData record, rendered with Table.tsx.
+ * Details flattens data.details into field/value rows, JSON-stringifying object values.
+ * History and Related pass data.history and data.related to Table under fixed column accessors.
+ */
+
 // @ts-nocheck
 import type React from "react";
 import { useState } from "react";

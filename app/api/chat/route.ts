@@ -1,3 +1,9 @@
+/**
+ * Next.js POST route that streams a chat reply from an Ollama model named by a local HTTP endpoint.
+ * Fetches the model name as text from http://127.0.0.1:8080/hello, then streams via the ai SDK streamText.
+ * Input: JSON body with messages. Output: StreamingTextResponse; a 500 Response on any error.
+ */
+
 import { createOllama } from "ollama-ai-provider";
 import { StreamingTextResponse, streamText } from "ai";
 

@@ -1,3 +1,6 @@
+//! Tauri command handlers for deep domain crawls, XLSX exports, crawl diffs and crawl cloning.
+//! `domain_crawl_command` opens and clears `deep_crawl_batches.db` (SQLite) and runs `domain_crawler::crawl_domain`.
+//! The Excel commands take `Vec<Value>` rows and return workbook bytes as `Vec<u8>`.
 use std::{
     collections::HashMap,
     sync::{Arc, RwLock},

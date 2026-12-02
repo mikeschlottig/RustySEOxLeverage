@@ -1,3 +1,5 @@
+//! Compares the hard-coded local version (`0.2.8`) with the latest GitHub release of mascanho/rustyseo.
+//! Network: GET api.github.com releases/latest with a fixed User-Agent and no explicit timeout. `version_check_command` unwraps `get_version`, so a failed check panics.
 use reqwest;
 use semver::Version;
 use serde::Serialize;

@@ -1,3 +1,8 @@
+/**
+ * Topic-modeling sidebar shell: stacks TopContainer above BottomContainer inside a bordered flex column.
+ * Pure layout with no state or side effects.
+ */
+
 import BottomContainer from "./BottomContainer";
 import TopContainer from "./TopContainer";
 

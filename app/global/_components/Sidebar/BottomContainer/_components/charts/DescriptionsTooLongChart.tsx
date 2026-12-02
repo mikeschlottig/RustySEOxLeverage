@@ -1,3 +1,10 @@
+/**
+ * Pie chart of the count in issuesData for the "Descriptions > 160 Chars" issue, against all crawled pages.
+ * Reads crawlData, issuesData and issuesView from `@/store/GlobalCrawlDataStore`; no Tauri calls or side effects.
+ * Slices are labelled "Too small" and "Normal"; the centre label text reads "Duplicate Desc.".
+ * Exports default `DescriptionsTooLongChart`. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 "use client";
 import * as React from "react";

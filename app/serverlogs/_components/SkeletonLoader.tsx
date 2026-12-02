@@ -1,3 +1,8 @@
+/**
+ * Seven-row placeholder list shown while server-log tables load.
+ * Exports `SkeletonLoader` with no props; stateless.
+ */
+
 export const SkeletonLoader = () => (
   <div className="space-y-2 py-0 w-full">
     <div className="flex items-center justify-between"></div>

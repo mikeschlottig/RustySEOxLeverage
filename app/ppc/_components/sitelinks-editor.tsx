@@ -1,3 +1,9 @@
+/**
+ * Editor for an ad's sitelinks: add up to 6, expand to edit link text, URL and two description lines.
+ * Controlled component: receives sitelinks and calls onChange with a new array; new ids are Date.now() strings.
+ * Field limits are set with maxLength: link text 25 characters, each description line 35.
+ */
+
 // @ts-nocheck
 "use client";
 

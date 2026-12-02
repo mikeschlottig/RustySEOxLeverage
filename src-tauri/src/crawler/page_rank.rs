@@ -1,3 +1,5 @@
+//! Fetches a domain's PageRank decimal from the OpenPageRank API via `fetch_page_rank`.
+//! Sends an HTTPS GET with an API key hard-coded in this file; returns the first entry's `page_rank_decimal`.
 use reqwest;
 use serde::Deserialize;
 use std::error::Error;

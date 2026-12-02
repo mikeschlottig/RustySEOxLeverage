@@ -1,3 +1,8 @@
+/**
+ * Read-only panel showing the saved PageSpeed Insights API key, masked until Show is clicked.
+ * Loads it through the Tauri command load_api_keys (field page_speed_key). Default export PagespeedInsightsApi.
+ */
+
 "use client";
 
 import { useEffect, useState } from "react";

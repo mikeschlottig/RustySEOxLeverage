@@ -1,3 +1,9 @@
+/**
+ * Sidebar shell for the PPC dashboard: Dashboard, My Ads and Previews navigation plus a New Ad button.
+ * Props: children, onAddNew, activeView and onViewChange; My Ads also dispatches a clearSelectedAd event.
+ * Settings and Help items exist only as commented-out JSX in the source.
+ */
+
 "use client";
 
 import type React from "react";

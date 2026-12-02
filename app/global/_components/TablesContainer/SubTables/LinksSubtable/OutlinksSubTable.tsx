@@ -1,3 +1,10 @@
+/**
+ * Outlinks sub-table: lists data[0]'s external links with anchor, URL, status, rel, target and title.
+ * Props: data (array of page objects). Shows a "Select a URL" placeholder when there are no external links.
+ * Export button writes those links to CSV via Tauri save and writeTextFile. Column-resize handles are attached once on mount.
+ * Built on the shared Table components from @/components/ui/table.
+ */
+
 // @ts-nocheck
 import { message, save } from "@tauri-apps/plugin-dialog";
 import { writeTextFile } from "@tauri-apps/plugin-fs";

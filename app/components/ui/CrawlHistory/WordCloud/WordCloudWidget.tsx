@@ -1,3 +1,9 @@
+/**
+ * Placeholder word-cloud widget that renders a hardcoded word list through react-wordcloud.
+ * No props. The words are a constant array (React = 50, JavaScript = 30).
+ * Renders a 400px-tall container; the try/catch only guards JSX creation, not child render errors.
+ */
+
 import React from "react";
 import WordCloud from "react-wordcloud";
 

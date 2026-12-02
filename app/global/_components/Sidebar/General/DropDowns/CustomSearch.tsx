@@ -1,3 +1,9 @@
+/**
+ * Collapsible Custom Search section of the General sidebar: counts pages using HTML, CSS and regex extractors.
+ * Reads crawlData and setCustomSearch from `@/store/GlobalCrawlDataStore`; writes the four totals via setCustomSearch.
+ * Exports default memoized `CustomSearch` component. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 import useGlobalCrawlStore from "@/store/GlobalCrawlDataStore";
 import React, { useMemo, useState, useCallback, memo, useEffect } from "react";

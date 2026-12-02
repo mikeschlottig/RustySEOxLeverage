@@ -1,3 +1,8 @@
+/**
+ * Two-tab panel (Technical, On-Page) rendering PerformanceSection and SEOtableSection for crawl data.
+ * Default export CrawlHistory({ dbdata, loading, crawl }); loading is accepted but not used.
+ */
+
 import React from "react";
 import PerformanceSection from "./PerformanceSection";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";

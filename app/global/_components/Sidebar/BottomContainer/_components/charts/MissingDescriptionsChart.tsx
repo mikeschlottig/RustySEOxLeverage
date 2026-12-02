@@ -1,3 +1,10 @@
+/**
+ * Pie chart of the count in issuesData for pages missing meta descriptions, against all crawled pages.
+ * Reads crawlData, javascript, css, issuesData and issuesView from `@/store/GlobalCrawlDataStore`; no Tauri calls.
+ * Centre label text reads "Duplicate Desc." and the local variable is named duplicatedDescriptions.
+ * Exports default `MissingDescriptionsChart`. `@ts-nocheck` disables type checking for this file.
+ */
+
 // @ts-nocheck
 "use client";
 import * as React from "react";

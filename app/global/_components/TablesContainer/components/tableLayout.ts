@@ -1,3 +1,8 @@
+/**
+ * Column widths, alignments and header labels for the 21-column crawl table in TableCrawl.tsx.
+ * Three arrays of equal length (21), indexed by column position; change them together.
+ */
+
 // Column configurations
 export const initialColumnWidths = [
   "40px", // ID

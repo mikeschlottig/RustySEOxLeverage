@@ -1,3 +1,8 @@
+/**
+ * Zustand store for the crawl list: per-URL entries (pending, crawled, error) and a global crawl status.
+ * Exports `useCrawlStore` with addCrawl, updateCrawlStatus, setStatus and resetCrawls. In memory only; no shallow comparison is used.
+ */
+
 import { create } from "zustand";
 
 type CrawlStatus = "idle" | "crawling" | "paused" | "completed" | "error";

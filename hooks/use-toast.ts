@@ -1,3 +1,9 @@
+/**
+ * Module-level toast store (shadcn style): one visible toast, dispatcher functions and a reducer.
+ * Exports `useToast`, `toast` and `reducer`; state lives in module scope, not React context.
+ * Removal delay is 1,000,000 ms; TOAST_LIMIT is 1.
+ */
+
 "use client"
 
 // Inspired by react-hot-toast library

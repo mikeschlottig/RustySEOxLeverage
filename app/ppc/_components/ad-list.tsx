@@ -1,3 +1,9 @@
+/**
+ * Card grid of saved ads with All, Search, Performance Max and Display filter tabs.
+ * Props: ads, onSelect, onClone and onDelete(adId); counts and filtering are computed in the component.
+ * Delete takes two clicks: the first arms a Confirm button, the second calls onDelete. No storage access.
+ */
+
 // @ts-nocheck
 "use client";
 

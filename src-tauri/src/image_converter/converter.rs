@@ -1,3 +1,6 @@
+//! Tauri command `handle_image_conversion`: resizes a base64 image and re-encodes it as JPEG, PNG, WebP.
+//! Input: base64 image, format, quality, width, height. Output: `Vec<String>` of 9 base64 images (3 formats x full, half, quarter size).
+//! The `format` and `quality` parameters are unused; invalid base64 or image data panics via `expect`.
 use base64::{
     alphabet::STANDARD,
     engine::general_purpose::{self, URL_SAFE},

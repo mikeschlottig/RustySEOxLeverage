@@ -1,3 +1,10 @@
+/**
+ * On-page SEO table of crawl rows (date, URL, title, description, headings, keywords), with search and sort.
+ * Default export SEOtableSection({ dbdata, crawl }). Loads rows with invoke("read_seo_data_from_db") on mount and when crawl changes.
+ * Invokes generate_seo_csv (CSV export through the Tauri save dialog and writeTextFile), clear_table_command with table "technical_data",
+ * and call_gsc_match_url for the per-URL query popup. keywords and headings are JSON.parse-d without a try/catch.
+ */
+
 // @ts-nocheck
 import React, { useState, useCallback, useEffect } from "react";
 import DatePicker from "react-datepicker";

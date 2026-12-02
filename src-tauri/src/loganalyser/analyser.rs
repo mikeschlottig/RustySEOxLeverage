@@ -1,3 +1,7 @@
+//! Analyses uploaded server-log files: parses them, tags crawlers, streams entries and builds an overview.
+//! Entry point `analyse_log(LogInput, AppHandle)`; emits `progress-update`, `log-analysis-chunk` and `log-analysis-complete`.
+//! Runs two threads: a progress emitter throttled to 100 ms, and a chunk streamer that reads `settings::load_settings` for chunk size and sleep.
+//! Returns Err("No logs found") when no entries parse.
 use chrono::NaiveDateTime;
 use rayon::prelude::*;
 use serde::{Deserialize, Serialize};
